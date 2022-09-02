@@ -4,3 +4,6 @@
 [submodule "pack/shinthirty/start/vim-airline-themes"]
 	path = pack/shinthirty/start/vim-airline-themes
 	url = git@github.com:vim-airline/vim-airline-themes.git
+[submodule "pack/shinthirty/start/dracula"]
+	path = pack/shinthirty/start/dracula
+	url = https://github.com/dracula/vim.git
