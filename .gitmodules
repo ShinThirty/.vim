@@ -7,3 +7,6 @@
 [submodule "pack/shinthirty/start/dracula"]
 	path = pack/shinthirty/start/dracula
 	url = https://github.com/dracula/vim.git
+[submodule "pack/shinthirty/start/vim-go"]
+	path = pack/shinthirty/start/vim-go
+	url = git@github.com:fatih/vim-go.git
