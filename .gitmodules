@@ -10,3 +10,6 @@
 [submodule "pack/shinthirty/start/vim-go"]
 	path = pack/shinthirty/start/vim-go
 	url = git@github.com:fatih/vim-go.git
+[submodule "pack/shinthirty/start/nerdtree"]
+	path = pack/shinthirty/start/nerdtree
+	url = git@github.com:preservim/nerdtree.git
