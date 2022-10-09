@@ -22,3 +22,6 @@
 [submodule "pack/shinthirty/start/ctrlp"]
 	path = pack/shinthirty/start/ctrlp
 	url = git@github.com:ctrlpvim/ctrlp.vim.git
+[submodule "pack/shinthirty/start/surround"]
+	path = pack/shinthirty/start/surround
+	url = git@github.com:tpope/vim-surround.git
