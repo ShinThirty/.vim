@@ -28,3 +28,6 @@
 [submodule "pack/shinthirty/start/repeat"]
 	path = pack/shinthirty/start/repeat
 	url = git@github.com:tpope/vim-repeat.git
+[submodule "pack/shinthirty/start/unimpaired"]
+	path = pack/shinthirty/start/unimpaired
+	url = git@github.com:tpope/vim-unimpaired.git
