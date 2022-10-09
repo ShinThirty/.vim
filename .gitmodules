@@ -25,3 +25,6 @@
 [submodule "pack/shinthirty/start/surround"]
 	path = pack/shinthirty/start/surround
 	url = git@github.com:tpope/vim-surround.git
+[submodule "pack/shinthirty/start/repeat"]
+	path = pack/shinthirty/start/repeat
+	url = git@github.com:tpope/vim-repeat.git
