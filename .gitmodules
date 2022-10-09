@@ -31,3 +31,6 @@
 [submodule "pack/shinthirty/start/unimpaired"]
 	path = pack/shinthirty/start/unimpaired
 	url = git@github.com:tpope/vim-unimpaired.git
+[submodule "pack/shinthirty/start/ale"]
+	path = pack/shinthirty/start/ale
+	url = git@github.com:dense-analysis/ale.git
