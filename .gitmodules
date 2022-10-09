@@ -31,3 +31,6 @@
 [submodule "pack/shinthirty/start/ale"]
 	path = pack/shinthirty/start/ale
 	url = git@github.com:dense-analysis/ale.git
+[submodule "pack/shinthirty/start/commentary"]
+	path = pack/shinthirty/start/commentary
+	url = git@github.com:tpope/vim-commentary.git
