@@ -61,3 +61,6 @@
 [submodule "pack/shinthirty/start/haskell-vim"]
 	path = pack/shinthirty/start/haskell-vim
 	url = git@github.com:neovimhaskell/haskell-vim.git
+[submodule "pack/shinthirty/start/sleuth"]
+	path = pack/shinthirty/start/sleuth
+	url = git@github.com:tpope/vim-sleuth.git
