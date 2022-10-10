@@ -58,3 +58,6 @@
 [submodule "pack/shinthirty/start/togglecursor"]
 	path = pack/shinthirty/start/togglecursor
 	url = git@github.com:jszakmeister/vim-togglecursor.git
+[submodule "pack/shinthirty/start/haskell-vim"]
+	path = pack/shinthirty/start/haskell-vim
+	url = git@github.com:neovimhaskell/haskell-vim.git
