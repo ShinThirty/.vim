@@ -40,3 +40,18 @@
 [submodule "pack/shinthirty/start/denops"]
 	path = pack/shinthirty/start/denops
 	url = git@github.com:vim-denops/denops.vim.git
+[submodule "pack/shinthirty/start/ddc"]
+	path = pack/shinthirty/start/ddc
+	url = git@github.com:Shougo/ddc.vim.git
+[submodule "pack/shinthirty/start/ddc-around"]
+	path = pack/shinthirty/start/ddc-around
+	url = git@github.com:Shougo/ddc-around.git
+[submodule "pack/shinthirty/start/ddc-matcher_head"]
+	path = pack/shinthirty/start/ddc-matcher_head
+	url = git@github.com:Shougo/ddc-matcher_head.git
+[submodule "pack/shinthirty/start/ddc-sorter_rank"]
+	path = pack/shinthirty/start/ddc-sorter_rank
+	url = git@github.com:Shougo/ddc-sorter_rank.git
+[submodule "pack/shinthirty/start/ddc-ale"]
+	path = pack/shinthirty/start/ddc-ale
+	url = git@github.com:statiolake/ddc-ale.git
