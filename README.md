@@ -1,3 +1,9 @@
+# Setup vim
+Install vim (check if pre-installed version works or not)
+Install deno
+Install fzf, fd and ripgrep
+Create symlink of dotfiles, such as vimrc and tmux.conf
+
 # Using git-submodules to version-control Vim plugins
 If you work across many computers (and even otherwise!), it's a good idea to keep a copy of your setup on the cloud, preferably in a git repository, and clone it on another machine when you need.
 Thus, you should keep the `.vim` directory along with your `.vimrc` version-controlled.
