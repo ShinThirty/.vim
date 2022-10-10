@@ -37,3 +37,6 @@
 [submodule "pack/shinthirty/start/vim-startify"]
 	path = pack/shinthirty/start/vim-startify
 	url = git@github.com:mhinz/vim-startify.git
+[submodule "pack/shinthirty/start/denops"]
+	path = pack/shinthirty/start/denops
+	url = git@github.com:vim-denops/denops.vim.git
