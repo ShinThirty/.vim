@@ -64,3 +64,6 @@
 [submodule "pack/shinthirty/start/sleuth"]
 	path = pack/shinthirty/start/sleuth
 	url = git@github.com:tpope/vim-sleuth.git
+[submodule "pack/ultima/start/devicons"]
+	path = pack/ultima/start/devicons
+	url = git@github.com:ryanoasis/vim-devicons.git
