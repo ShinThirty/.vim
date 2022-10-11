@@ -45,20 +45,20 @@ git commit -m "Added submodules."
     ```
     git clone --recursive https://github.com/username/reponame.git
     ```
-    
+
 - Symlink `.vim` and `.vimrc`:
 
     ```
     ln -sf reponame ~/.vim
     ln -sf reponame/vimrc ~/.vimrc
     ```
-    
+
 - Generate helptags for plugins:
     ```
     vim
     :helptags ALL
     ```
-    
+
 ### Removing plugins
 To remove `foo`:
 ```
