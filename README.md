@@ -1,11 +1,17 @@
-# Setup vim and tmux
-Install vim (check if pre-installed version works or not)
+# Setup vim
+On Mac, install vim with `homebrew`. The MacOS pre-installed version has some features disabled so it is recommended to install vim from `homebrew` instead.
 
+## Dependencies of `ddc`
 Install deno
 
+## Dependencies of fuzzy finder
 Install fzf, fd and ripgrep
 
-Create symlink of dotfiles, such as vimrc and tmux.conf
+## Symlink dotfiles
+Create symlink of vimrc to `~/.vimrc`
+
+# Setup tmux
+Create symlink of tmux.conf to `.tmux.conf`
 
 # Using git-submodules to version-control Vim plugins
 If you work across many computers (and even otherwise!), it's a good idea to keep a copy of your setup on the cloud, preferably in a git repository, and clone it on another machine when you need.
