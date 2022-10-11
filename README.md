@@ -1,7 +1,10 @@
-# Setup vim
+# Setup vim and tmux
 Install vim (check if pre-installed version works or not)
+
 Install deno
+
 Install fzf, fd and ripgrep
+
 Create symlink of dotfiles, such as vimrc and tmux.conf
 
 # Using git-submodules to version-control Vim plugins
