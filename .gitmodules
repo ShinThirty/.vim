@@ -73,3 +73,6 @@
 [submodule "pack/shinthirty/start/bufferline"]
 	path = pack/shinthirty/start/bufferline
 	url = git@github.com:bling/vim-bufferline.git
+[submodule "pack/shinthirty/start/flog"]
+	path = pack/shinthirty/start/flog
+	url = git@github.com:rbong/vim-flog.git
