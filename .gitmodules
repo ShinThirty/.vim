@@ -67,3 +67,6 @@
 [submodule "pack/ultima/start/devicons"]
 	path = pack/ultima/start/devicons
 	url = git@github.com:ryanoasis/vim-devicons.git
+[submodule "pack/shinthirty/start/tagbar"]
+	path = pack/shinthirty/start/tagbar
+	url = git@github.com:preservim/tagbar.git

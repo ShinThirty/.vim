@@ -7,6 +7,9 @@ Install deno
 ## Dependencies of fuzzy finder
 Install fzf, fd and ripgrep
 
+## Dependencies of `tagbar`
+Install `Universal Ctags`
+
 ## Symlink dotfiles
 Create symlink of vimrc to `~/.vimrc`
 
@@ -19,7 +22,7 @@ Thus, you should keep the `.vim` directory along with your `.vimrc` version-cont
 
 But when you have plugins installed inside `.vim/bundle` (if you use [pathogen](https://github.com/tpope/vim-pathogen)), or inside `.vim/pack` (if you use Vim 8's packages), keeping a copy where you want to be able to update the plugins (individual git repositories), as well as your vim-configuration as a whole, requires you to use git submodules.
 
-### Creating the repository
+## Creating the repository
 Initialize a git repository inside your `.vim` directory, add everything (including the vimrc), commit and push to a GitHub/BitBucket/GitLab repository:
 ```
 cd ~/.vim
@@ -37,7 +40,7 @@ cd ~/.vim
 git submodule init
 ```
 
-### Installing plugins
+## Installing plugins
 To install plugins (say always-loaded `foo` and optionally-loaded `bar`, located at `https://github.com/manasthakur/foo` and `https://github.com/manasthakur/bar`, respectively) using Vim 8's package feature:
 ```
 git submodule add https://github.com/manasthakur/foo.git pack/plugins/start/foo
@@ -45,7 +48,7 @@ git submodule add https://github.com/manasthakur/bar.git pack/plugins/opt/bar
 git commit -m "Added submodules."
 ```
 
-### Replicating the repository on a machine
+## Replicating the repository on a machine
 - Clone the repository (_recursively_ to clone plugins as well):
 
     ```
@@ -65,7 +68,7 @@ git commit -m "Added submodules."
     :helptags ALL
     ```
 
-### Removing plugins
+## Removing plugins
 To remove `foo`:
 ```
 cd ~/.vim
@@ -74,7 +77,7 @@ git rm -r pack/plugins/start/foo
 rm -r .git/modules/pack/plugins/start/foo
 ```
 
-### Updating plugins
+## Updating plugins
 To update `foo`:
 ```
 cd ~/.vim/pack/plugins/start/foo
