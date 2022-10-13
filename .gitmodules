@@ -76,3 +76,6 @@
 [submodule "pack/shinthirty/start/flog"]
 	path = pack/shinthirty/start/flog
 	url = git@github.com:rbong/vim-flog.git
+[submodule "pack/shinthirty/start/undotree"]
+	path = pack/shinthirty/start/undotree
+	url = git@github.com:mbbill/undotree.git
