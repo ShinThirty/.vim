@@ -56,8 +56,11 @@ colorscheme dracula
 " let airline use powerline fonts
 let g:airline_powerline_fonts = 1
 
-" setup ale global fixers
-let g:ale_fixers = {'*': ['remove_trailing_lines', 'trim_whitespace']}
+" setup ale fixers
+let g:ale_fixers = {
+      \ '*': ['remove_trailing_lines', 'trim_whitespace'],
+      \ 'sh': ['shfmt'],
+      \ }
 
 " don't let bufferline echo to the command bar
 let g:bufferline_echo = 0
