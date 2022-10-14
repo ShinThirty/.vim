@@ -13,6 +13,9 @@ Install `Universal Ctags`
 ## Shell script
 Install bash-language-server, shellcheck and shfmt
 
+## Vim script
+Install vim-language-server
+
 ## Symlink dotfiles
 Create symlink of vimrc to `~/.vimrc`
 
