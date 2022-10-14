@@ -59,6 +59,9 @@ let g:airline_powerline_fonts = 1
 " setup ale global fixers
 let g:ale_fixers = {'*': ['remove_trailing_lines', 'trim_whitespace']}
 
+" don't let bufferline echo to the command bar
+let g:bufferline_echo = 0
+
 " add fzf to rtp
 set rtp+=/usr/local/opt/fzf
 
