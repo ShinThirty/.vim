@@ -10,6 +10,9 @@ Install fzf, fd and ripgrep
 ## Dependencies of `tagbar`
 Install `Universal Ctags`
 
+## Shell script
+Install bash-language-server, shellcheck and shfmt
+
 ## Symlink dotfiles
 Create symlink of vimrc to `~/.vimrc`
 
