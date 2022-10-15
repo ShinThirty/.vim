@@ -29,6 +29,9 @@ Create symlink of vimrc to `~/.vimrc`
 # Setup tmux
 Create symlink of tmux.conf to `.tmux.conf`
 
+# Terminal file manager
+Install `nnn` following the installation instruction in their README.
+
 # Using git-submodules to version-control Vim plugins
 If you work across many computers (and even otherwise!), it's a good idea to keep a copy of your setup on the cloud, preferably in a git repository, and clone it on another machine when you need.
 Thus, you should keep the `.vim` directory along with your `.vimrc` version-controlled.
