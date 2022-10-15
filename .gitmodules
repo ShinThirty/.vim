@@ -85,3 +85,12 @@
 [submodule "pack/shinthirty/start/targets"]
 	path = pack/shinthirty/start/targets
 	url = git@github.com:wellle/targets.vim.git
+[submodule "pack/shinthirty/start/ultisnips"]
+	path = pack/shinthirty/start/ultisnips
+	url = git@github.com:SirVer/ultisnips.git
+[submodule "pack/shinthirty/start/snippets"]
+	path = pack/shinthirty/start/snippets
+	url = git@github.com:honza/vim-snippets.git
+[submodule "pack/shinthirty/start/ddc-ultisnips"]
+	path = pack/shinthirty/start/ddc-ultisnips
+	url = git@github.com:matsui54/ddc-ultisnips.git

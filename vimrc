@@ -98,6 +98,9 @@ let g:haskell_backpack = 1                " to enable highlighting of backpack k
 " instant-markdown configurations
 let g:instant_markdown_autostart = 0
 
+" ultisnips configurations
+let g:UltiSnipsEditSplit = "vertical"
+
 " tagbar configurations
 nnoremap <silent> <F8> :TagbarToggle<CR>
 nnoremap t] :call tagbar#jumpToNearbyTag(1, 'nearest', 's')<CR>
@@ -122,20 +125,13 @@ vnoremap p "_dP
 " Customize global settings
 " Use around and ale sources
 " https://github.com/Shougo/ddc-around
-call ddc#custom#patch_global('sources', ['around', 'ale'])
+call ddc#custom#patch_global('sources', ['around', 'ale', 'ultisnips'])
 
-" Use matcher_head and sorter_rank.
-" https://github.com/Shougo/ddc-matcher_head
-" https://github.com/Shougo/ddc-sorter_rank
+" Customize source options and source params
 call ddc#custom#patch_global('sourceOptions', {
-      \ '_': {
-      \   'matchers': ['matcher_head'],
-      \   'sorters': ['sorter_rank']},
-      \ })
-
-" Change source options
-call ddc#custom#patch_global('sourceOptions', {
+      \ '_': {'matchers': ['matcher_head'], 'sorters': ['sorter_rank']},
       \ 'around': {'mark': 'A'},
+      \ 'ultisnips': {'mark': 'US'},
       \ })
 call ddc#custom#patch_global('sourceParams', {
       \ 'around': {'maxSize': 500},
@@ -150,17 +146,6 @@ call ddc#custom#patch_filetype(['c', 'cpp'], 'sourceOptions', {
 call ddc#custom#patch_filetype('markdown', 'sourceParams', {
       \ 'around': {'maxSize': 100},
       \ })
-
-" Mappings
-
-" <TAB>: completion.
-inoremap <silent><expr> <TAB>
-\ ddc#map#pum_visible() ? '<C-n>' :
-\ (col('.') <= 1 <Bar><Bar> getline('.')[col('.') - 2] =~# '\s') ?
-\ '<TAB>' : ddc#map#manual_complete()
-
-" <S-TAB>: completion back.
-inoremap <expr><S-TAB>  ddc#map#pum_visible() ? '<C-p>' : '<C-h>'
 
 " Use ddc.
 call ddc#enable()
