@@ -7,6 +7,8 @@ Install deno
 ## Dependencies of fuzzy finder
 Install fzf, fd and ripgrep
 
+Install `as-tree` to use it together with `fd` for displaying the search results in a tree
+
 ## Dependencies of `tagbar`
 Install `Universal Ctags`
 
