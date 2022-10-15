@@ -82,3 +82,6 @@
 [submodule "pack/shinthirty/start/instant-markdown"]
 	path = pack/shinthirty/start/instant-markdown
 	url = git@github.com:instant-markdown/vim-instant-markdown.git
+[submodule "pack/shinthirty/start/targets"]
+	path = pack/shinthirty/start/targets
+	url = git@github.com:wellle/targets.vim.git
