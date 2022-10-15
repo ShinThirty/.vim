@@ -10,6 +10,13 @@ Install fzf, fd and ripgrep
 ## Dependencies of `tagbar`
 Install `Universal Ctags`
 
+## Dependencies of `vim-instant-markdown`
+Install the mini server by
+
+```
+yarn global add instant-markdown-d
+```
+
 ## Shell script
 Install bash-language-server, shellcheck and shfmt
 

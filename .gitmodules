@@ -79,3 +79,6 @@
 [submodule "pack/shinthirty/start/undotree"]
 	path = pack/shinthirty/start/undotree
 	url = git@github.com:mbbill/undotree.git
+[submodule "pack/shinthirty/start/instant-markdown"]
+	path = pack/shinthirty/start/instant-markdown
+	url = git@github.com:instant-markdown/vim-instant-markdown.git
