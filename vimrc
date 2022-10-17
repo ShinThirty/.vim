@@ -105,12 +105,12 @@ let g:instant_markdown_autostart = 0
 let g:UltiSnipsEditSplit = "vertical"
 
 " tagbar configurations
-nnoremap <silent> <F8> :TagbarToggle<CR>
+nnoremap <silent> <leader>] :TagbarToggle<CR>
 nnoremap t] :call tagbar#jumpToNearbyTag(1, 'nearest', 's')<CR>
 nnoremap t[ :call tagbar#jumpToNearbyTag(-1, 'nearest', 's')<CR>
 
 " undotree configurations
-nnoremap <silent> <F5> :UndotreeToggle<CR>
+nnoremap <silent> <leader>[ :UndotreeToggle<CR>
 
 " fdoc is yaml
 autocmd BufRead,BufNewFile *.fdoc set filetype=yaml
