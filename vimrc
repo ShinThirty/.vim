@@ -69,7 +69,7 @@ let g:bufferline_echo = 0
 set rtp+=/usr/local/opt/fzf
 
 " makes highlighted yank persistent
-let g:highlightedyank_highlight_duration = -1
+let g:highlightedyank_highlight_duration = 1000
 
 " don't jump to errors after metalinter is invoked
 let g:go_jump_to_error = 0
