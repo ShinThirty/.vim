@@ -124,3 +124,6 @@
 [submodule "pack/shinthirty/start/limelight"]
 	path = pack/shinthirty/start/limelight
 	url = git@github.com:junegunn/limelight.vim.git
+[submodule "pack/shinthirty/start/easy-align"]
+	path = pack/shinthirty/start/easy-align
+	url = git@github.com:junegunn/vim-easy-align.git

@@ -104,6 +104,10 @@ let g:instant_markdown_autostart = 0
 " ultisnips configurations
 let g:UltiSnipsEditSplit = "vertical"
 
+" easy-align
+xnoremap <leader>a <Plug>(EasyAlign)
+nnoremap <leader>a <Plug>(EasyAlign)
+
 " goyo mode
 nnoremap <silent> <leader>z :Goyo<CR>
 let g:goyo_width = 140
