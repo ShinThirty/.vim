@@ -106,3 +106,6 @@
 [submodule "pack/shinthirty/start/textobj-indent"]
 	path = pack/shinthirty/start/textobj-indent
 	url = git@github.com:kana/vim-textobj-indent.git
+[submodule "pack/shinthirty/start/ReplaceWithRegister"]
+	path = pack/shinthirty/start/ReplaceWithRegister
+	url = git@github.com:vim-scripts/ReplaceWithRegister.git
