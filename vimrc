@@ -104,6 +104,49 @@ let g:instant_markdown_autostart = 0
 " ultisnips configurations
 let g:UltiSnipsEditSplit = "vertical"
 
+" goyo mode
+nnoremap <silent> <leader>z :Goyo<CR>
+let g:goyo_width = 140
+let g:goyo_height = "100%"
+let g:goyo_linenr = 1
+
+function! s:goyo_enter()
+  if executable('tmux') && strlen($TMUX)
+    silent !tmux set status off
+    silent !tmux list-panes -F '\#F' | grep -q Z || tmux resize-pane -Z
+  endif
+  set noshowmode
+  set noshowcmd
+  set scrolloff=999
+  Limelight
+  let b:quitting = 0
+  let b:quitting_bang = 0
+  autocmd QuitPre <buffer> let b:quitting = 1
+  cabbrev <buffer> q! let b:quitting_bang = 1 <bar> q!
+endfunction
+
+function! s:goyo_leave()
+  if executable('tmux') && strlen($TMUX)
+    silent !tmux set status on
+    silent !tmux list-panes -F '\#F' | grep -q Z && tmux resize-pane -Z
+  endif
+  set showmode
+  set showcmd
+  set scrolloff=5
+  Limelight!
+  " Quit Vim if this is the only remaining buffer
+  if b:quitting && len(filter(range(1, bufnr('$')), 'buflisted(v:val)')) == 1
+    if b:quitting_bang
+      qa!
+    else
+      qa
+    endif
+  endif
+endfunction
+
+autocmd! User GoyoEnter nested call <SID>goyo_enter()
+autocmd! User GoyoLeave nested call <SID>goyo_leave()
+
 " tagbar configurations
 nnoremap <silent> <leader>] :TagbarToggle<CR>
 nnoremap t] :call tagbar#jumpToNearbyTag(1, 'nearest', 's')<CR>
@@ -111,6 +154,8 @@ nnoremap t[ :call tagbar#jumpToNearbyTag(-1, 'nearest', 's')<CR>
 
 " undotree configurations
 nnoremap <silent> <leader>[ :UndotreeToggle<CR>
+let g:undotree_CustomUndotreeCmd = "vertical 32 new"
+let g:undotree_CustomDiffpanelCmd = "belowright 12 new"
 
 " fdoc is yaml
 autocmd BufRead,BufNewFile *.fdoc set filetype=yaml
@@ -152,4 +197,3 @@ call ddc#custom#patch_filetype('markdown', 'sourceParams', {
 
 " Use ddc.
 call ddc#enable()
-

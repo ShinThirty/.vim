@@ -118,3 +118,9 @@
 [submodule "pack/shinthirty/start/eunuch"]
 	path = pack/shinthirty/start/eunuch
 	url = git@github.com:tpope/vim-eunuch.git
+[submodule "pack/shinthirty/start/goyo"]
+	path = pack/shinthirty/start/goyo
+	url = git@github.com:junegunn/goyo.vim.git
+[submodule "pack/shinthirty/start/limelight"]
+	path = pack/shinthirty/start/limelight
+	url = git@github.com:junegunn/limelight.vim.git
