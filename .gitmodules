@@ -94,3 +94,15 @@
 [submodule "pack/shinthirty/start/ddc-ultisnips"]
 	path = pack/shinthirty/start/ddc-ultisnips
 	url = git@github.com:matsui54/ddc-ultisnips.git
+[submodule "pack/shinthirty/start/textobj-user"]
+	path = pack/shinthirty/start/textobj-user
+	url = git@github.com:kana/vim-textobj-user.git
+[submodule "pack/shinthirty/start/textobj-entire"]
+	path = pack/shinthirty/start/textobj-entire
+	url = git@github.com:kana/vim-textobj-entire.git
+[submodule "pack/shinthirty/start/textobj-word-column"]
+	path = pack/shinthirty/start/textobj-word-column
+	url = git@github.com:idbrii/textobj-word-column.vim.git
+[submodule "pack/shinthirty/start/textobj-indent"]
+	path = pack/shinthirty/start/textobj-indent
+	url = git@github.com:kana/vim-textobj-indent.git
