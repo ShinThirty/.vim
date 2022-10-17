@@ -112,3 +112,6 @@
 [submodule "pack/shinthirty/start/exchange"]
 	path = pack/shinthirty/start/exchange
 	url = git@github.com:tommcdo/vim-exchange.git
+[submodule "pack/shinthirty/start/highlightedyank"]
+	path = pack/shinthirty/start/highlightedyank
+	url = git@github.com:machakann/vim-highlightedyank.git
