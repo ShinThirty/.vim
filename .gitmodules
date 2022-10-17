@@ -115,3 +115,6 @@
 [submodule "pack/shinthirty/start/highlightedyank"]
 	path = pack/shinthirty/start/highlightedyank
 	url = git@github.com:machakann/vim-highlightedyank.git
+[submodule "pack/shinthirty/start/eunuch"]
+	path = pack/shinthirty/start/eunuch
+	url = git@github.com:tpope/vim-eunuch.git
