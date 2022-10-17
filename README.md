@@ -28,6 +28,8 @@ Install vim-language-server
 ## Symlink dotfiles
 Create symlink of vimrc to `~/.vimrc`
 
+Create symlink of ideavimrc to `~/.ideavimrc`
+
 # Setup tmux
 Create symlink of tmux.conf to `.tmux.conf`
 
