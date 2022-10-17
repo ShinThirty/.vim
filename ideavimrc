@@ -12,7 +12,7 @@ map Q gq
 map <leader>d <Action>(Debug)
 map <leader>r <Action>(RenameElement)
 map <leader>c <Action>(Stop)
-map <leader>z <Action>(ToggleDistractionFreeMode)
+map <leader>z <Action>(ToggleZenMode)
 map <leader>s <Action>(SelectInProjectView)
 map <leader>a <Action>(Annotate)
 map <leader>h <Action>(Vcs.ShowTabbedFileHistory)
