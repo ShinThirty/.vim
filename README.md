@@ -53,7 +53,7 @@ Create symlink of kubectl.zsh to `~/.kubectl.zsh` and source it in `.zshrc` if n
 Create symlink of tmux.conf to `.tmux.conf`
 
 # Terminal file manager
-Install `nnn` following the installation instruction in their README.
+Install `broot` [here](https://dystroy.org/broot/install/).
 
 # Cheatsheet
 Install `cheat` and create symlink for its configuration in `~/.config/cheat` directory.
