@@ -168,6 +168,9 @@ autocmd BufRead,BufNewFile *.fdoc set filetype=yaml
 autocmd BufRead,BufNewFile *.md set filetype=markdown
 autocmd BufRead,BufNewFile *.md set spell
 
+" gitconfig is gitconfig
+autocmd BufRead,BufNewFile gitconfig set filetype=gitconfig
+
 " automatically rebalance windows on vim resize
 autocmd VimResized * :wincmd =
 
