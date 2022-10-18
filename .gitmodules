@@ -127,3 +127,6 @@
 [submodule "pack/shinthirty/start/easy-align"]
 	path = pack/shinthirty/start/easy-align
 	url = git@github.com:junegunn/vim-easy-align.git
+[submodule "pack/shinthirty/start/fzf"]
+	path = pack/shinthirty/start/fzf
+	url = git@github.com:junegunn/fzf.vim.git

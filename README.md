@@ -9,6 +9,18 @@ Install fzf, fd and ripgrep
 
 Install `as-tree` to use it together with `fd` for displaying the search results in a tree
 
+Install `bat` and `bat-extras` scripts
+
+```
+brew install eth-p/software/bat-extras
+```
+
+Note that this will also install `delta`, which is desired.
+
+If `delta` is not auto installed then one needs to install it manually.
+
+`delta` requires configurations change in `gitconfig`. Follow the instructions on its README.
+
 ## Dependencies of `tagbar`
 Install `Universal Ctags`
 
