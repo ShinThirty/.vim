@@ -47,11 +47,16 @@ Create symlink of vimrc to `~/.vimrc`
 
 Create symlink of ideavimrc to `~/.ideavimrc`
 
+Create symlink of kubectl.zsh to `~/.kubectl.zsh` and source it in `.zshrc` if needed.
+
 # Setup tmux
 Create symlink of tmux.conf to `.tmux.conf`
 
 # Terminal file manager
 Install `nnn` following the installation instruction in their README.
+
+# Cheatsheet
+Install `cheat` and create symlink for its configuration in `~/.config/cheat` directory.
 
 # Using git-submodules to version-control Vim plugins
 If you work across many computers (and even otherwise!), it's a good idea to keep a copy of your setup on the cloud, preferably in a git repository, and clone it on another machine when you need.
