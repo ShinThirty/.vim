@@ -19,7 +19,7 @@ Note that this will also install `delta`, which is desired.
 
 If `delta` is not auto installed then one needs to install it manually.
 
-`delta` requires configurations change in `gitconfig`. Follow the instructions on its README.
+`delta` requires configurations change in `gitconfig`. Create symlink of gitconfig to `~/.gitconfig`.
 
 ## Dependencies of `tagbar`
 Install `Universal Ctags`
