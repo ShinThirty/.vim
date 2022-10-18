@@ -55,6 +55,9 @@ Create symlink of tmux.conf to `.tmux.conf`
 # Terminal file manager
 Install `broot` [here](https://dystroy.org/broot/install/).
 
+# Command line search
+Install `mcfly` [here](https://github.com/cantino/mcfly), configuration is already handled.
+
 # Cheatsheet
 Install `cheat` and create symlink for its configuration in `~/.config/cheat` directory.
 
