@@ -1,3 +1,6 @@
+# List of new(ish) command line tools
+Check out the new(ish) command line tools [here](https://jvns.ca/blog/2022/04/12/a-list-of-new-ish--command-line-tools/)
+
 # Setup vim
 On Mac, install vim with `homebrew`. The MacOS pre-installed version has some features disabled so it is recommended to install vim from `homebrew` instead.
 
