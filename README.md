@@ -7,6 +7,8 @@ Install deno
 ## Dependencies of fuzzy finder
 Install fzf, fd and ripgrep
 
+Setup common zshrc settings [here](https://gist.github.com/ShinThirty/19fc8a3ca8fd8daf330174ace9c2ed69).
+
 Install `as-tree` to use it together with `fd` for displaying the search results in a tree
 
 Install `bat` and `bat-extras` scripts
