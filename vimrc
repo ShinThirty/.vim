@@ -174,6 +174,11 @@ autocmd BufRead,BufNewFile gitconfig set filetype=gitconfig
 " automatically rebalance windows on vim resize
 autocmd VimResized * :wincmd =
 
+" Change cursor shape in different modes
+let &t_SI = "\<Esc>[6 q"
+let &t_SR = "\<Esc>[4 q"
+let &t_EI = "\<Esc>[2 q"
+
 " Don't copy the contents of an overwritten selection.
 vnoremap p "_dP
 
