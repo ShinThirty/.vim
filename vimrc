@@ -60,6 +60,7 @@ let g:airline_powerline_fonts = 1
 let g:ale_fixers = {
       \ '*': ['remove_trailing_lines', 'trim_whitespace'],
       \ 'sh': ['shfmt'],
+      \ 'yaml': ['prettier'],
       \ }
 
 " don't let bufferline echo to the command bar
