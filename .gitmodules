@@ -127,3 +127,6 @@
 [submodule "pack/shinthirty/start/fzf"]
 	path = pack/shinthirty/start/fzf
 	url = git@github.com:junegunn/fzf.vim.git
+[submodule "pack/shinthirty/start/ddc-ui-native"]
+	path = pack/shinthirty/start/ddc-ui-native
+	url = git@github.com:Shougo/ddc-ui-native.git

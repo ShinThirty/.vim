@@ -190,6 +190,12 @@ let &t_EI = "\<Esc>[2 q"
 vnoremap p "_dP
 
 " Customize global settings
+
+" You must set the default ui.
+" Note: native ui
+" https://github.com/Shougo/ddc-ui-native
+call ddc#custom#patch_global('ui', 'native')
+
 " Use around and ale sources
 " https://github.com/Shougo/ddc-around
 call ddc#custom#patch_global('sources', ['around', 'ale', 'ultisnips'])
