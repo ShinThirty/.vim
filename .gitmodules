@@ -43,9 +43,6 @@
 [submodule "pack/shinthirty/start/ddc"]
 	path = pack/shinthirty/start/ddc
 	url = git@github.com:Shougo/ddc.vim.git
-[submodule "pack/shinthirty/start/ddc-around"]
-	path = pack/shinthirty/start/ddc-around
-	url = git@github.com:Shougo/ddc-around.git
 [submodule "pack/shinthirty/start/ddc-matcher_head"]
 	path = pack/shinthirty/start/ddc-matcher_head
 	url = git@github.com:Shougo/ddc-matcher_head.git
@@ -130,3 +127,6 @@
 [submodule "pack/shinthirty/start/ddc-ui-native"]
 	path = pack/shinthirty/start/ddc-ui-native
 	url = git@github.com:Shougo/ddc-ui-native.git
+[submodule "pack/shinthirty/start/ddc-source-around"]
+	path = pack/shinthirty/start/ddc-source-around
+	url = git@github.com:Shougo/ddc-source-around.git

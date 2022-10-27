@@ -191,13 +191,10 @@ vnoremap p "_dP
 
 " Customize global settings
 
-" You must set the default ui.
-" Note: native ui
-" https://github.com/Shougo/ddc-ui-native
+" Customize ui
 call ddc#custom#patch_global('ui', 'native')
 
-" Use around and ale sources
-" https://github.com/Shougo/ddc-around
+" Customize sources
 call ddc#custom#patch_global('sources', ['around', 'ale', 'ultisnips'])
 
 " Customize source options and source params
