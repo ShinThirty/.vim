@@ -4,18 +4,6 @@
 [submodule "pack/shinthirty/start/vim-airline-themes"]
 	path = pack/shinthirty/start/vim-airline-themes
 	url = git@github.com:vim-airline/vim-airline-themes.git
-[submodule "pack/shinthirty/start/dracula"]
-	path = pack/shinthirty/start/dracula
-	url = https://github.com/dracula/vim.git
-[submodule "pack/shinthirty/start/vim-go"]
-	path = pack/shinthirty/start/vim-go
-	url = git@github.com:fatih/vim-go.git
-[submodule "pack/shinthirty/start/vim-dirvish"]
-	path = pack/shinthirty/start/vim-dirvish
-	url = git@github.com:justinmk/vim-dirvish.git
-[submodule "pack/shinthirty/start/vim-fugitive"]
-	path = pack/shinthirty/start/vim-fugitive
-	url = git@github.com:tpope/vim-fugitive.git
 [submodule "pack/shinthirty/start/vim-gitgutter"]
 	path = pack/shinthirty/start/vim-gitgutter
 	url = git@github.com:airblade/vim-gitgutter.git
@@ -28,30 +16,9 @@
 [submodule "pack/shinthirty/start/unimpaired"]
 	path = pack/shinthirty/start/unimpaired
 	url = git@github.com:tpope/vim-unimpaired.git
-[submodule "pack/shinthirty/start/ale"]
-	path = pack/shinthirty/start/ale
-	url = git@github.com:dense-analysis/ale.git
 [submodule "pack/shinthirty/start/commentary"]
 	path = pack/shinthirty/start/commentary
 	url = git@github.com:tpope/vim-commentary.git
-[submodule "pack/shinthirty/start/vim-startify"]
-	path = pack/shinthirty/start/vim-startify
-	url = git@github.com:mhinz/vim-startify.git
-[submodule "pack/shinthirty/start/denops"]
-	path = pack/shinthirty/start/denops
-	url = git@github.com:vim-denops/denops.vim.git
-[submodule "pack/shinthirty/start/ddc"]
-	path = pack/shinthirty/start/ddc
-	url = git@github.com:Shougo/ddc.vim.git
-[submodule "pack/shinthirty/start/ddc-matcher_head"]
-	path = pack/shinthirty/start/ddc-matcher_head
-	url = git@github.com:Shougo/ddc-matcher_head.git
-[submodule "pack/shinthirty/start/ddc-sorter_rank"]
-	path = pack/shinthirty/start/ddc-sorter_rank
-	url = git@github.com:Shougo/ddc-sorter_rank.git
-[submodule "pack/shinthirty/start/ddc-ale"]
-	path = pack/shinthirty/start/ddc-ale
-	url = git@github.com:statiolake/ddc-ale.git
 [submodule "pack/shinthirty/start/haskell-vim"]
 	path = pack/shinthirty/start/haskell-vim
 	url = git@github.com:neovimhaskell/haskell-vim.git
@@ -61,33 +28,9 @@
 [submodule "pack/ultima/start/devicons"]
 	path = pack/ultima/start/devicons
 	url = git@github.com:ryanoasis/vim-devicons.git
-[submodule "pack/shinthirty/start/tagbar"]
-	path = pack/shinthirty/start/tagbar
-	url = git@github.com:preservim/tagbar.git
 [submodule "pack/shinthirty/start/bufferline"]
 	path = pack/shinthirty/start/bufferline
 	url = git@github.com:bling/vim-bufferline.git
-[submodule "pack/shinthirty/start/flog"]
-	path = pack/shinthirty/start/flog
-	url = git@github.com:rbong/vim-flog.git
-[submodule "pack/shinthirty/start/undotree"]
-	path = pack/shinthirty/start/undotree
-	url = git@github.com:mbbill/undotree.git
-[submodule "pack/shinthirty/start/instant-markdown"]
-	path = pack/shinthirty/start/instant-markdown
-	url = git@github.com:instant-markdown/vim-instant-markdown.git
-[submodule "pack/shinthirty/start/targets"]
-	path = pack/shinthirty/start/targets
-	url = git@github.com:wellle/targets.vim.git
-[submodule "pack/shinthirty/start/ultisnips"]
-	path = pack/shinthirty/start/ultisnips
-	url = git@github.com:SirVer/ultisnips.git
-[submodule "pack/shinthirty/start/snippets"]
-	path = pack/shinthirty/start/snippets
-	url = git@github.com:honza/vim-snippets.git
-[submodule "pack/shinthirty/start/ddc-ultisnips"]
-	path = pack/shinthirty/start/ddc-ultisnips
-	url = git@github.com:matsui54/ddc-ultisnips.git
 [submodule "pack/shinthirty/start/textobj-user"]
 	path = pack/shinthirty/start/textobj-user
 	url = git@github.com:kana/vim-textobj-user.git
@@ -109,24 +52,15 @@
 [submodule "pack/shinthirty/start/highlightedyank"]
 	path = pack/shinthirty/start/highlightedyank
 	url = git@github.com:machakann/vim-highlightedyank.git
-[submodule "pack/shinthirty/start/eunuch"]
-	path = pack/shinthirty/start/eunuch
-	url = git@github.com:tpope/vim-eunuch.git
-[submodule "pack/shinthirty/start/goyo"]
-	path = pack/shinthirty/start/goyo
-	url = git@github.com:junegunn/goyo.vim.git
-[submodule "pack/shinthirty/start/limelight"]
-	path = pack/shinthirty/start/limelight
-	url = git@github.com:junegunn/limelight.vim.git
 [submodule "pack/shinthirty/start/easy-align"]
 	path = pack/shinthirty/start/easy-align
 	url = git@github.com:junegunn/vim-easy-align.git
-[submodule "pack/shinthirty/start/fzf"]
-	path = pack/shinthirty/start/fzf
-	url = git@github.com:junegunn/fzf.vim.git
-[submodule "pack/shinthirty/start/ddc-ui-native"]
-	path = pack/shinthirty/start/ddc-ui-native
-	url = git@github.com:Shougo/ddc-ui-native.git
-[submodule "pack/shinthirty/start/ddc-source-around"]
-	path = pack/shinthirty/start/ddc-source-around
-	url = git@github.com:Shougo/ddc-source-around.git
+[submodule "pack/shinthirty/start/gruvbox"]
+	path = pack/shinthirty/start/gruvbox
+	url = git@github.com:morhetz/gruvbox.git
+[submodule "pack/shinthirty/start/tmuxline"]
+	path = pack/shinthirty/start/tmuxline
+	url = git@github.com:edkolev/tmuxline.vim.git
+[submodule "pack/shinthirty/start/healthcheck"]
+	path = pack/shinthirty/start/healthcheck
+	url = git@github.com:rhysd/vim-healthcheck.git
