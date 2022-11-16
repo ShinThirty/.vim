@@ -91,9 +91,6 @@
 [submodule "pack/shinthirty/start/characterize"]
 	path = pack/shinthirty/start/characterize
 	url = git@github.com:tpope/vim-characterize.git
-[submodule "pack/shinthirty/start/indentLine"]
-	path = pack/shinthirty/start/indentLine
-	url = git@github.com:Yggdroot/indentLine.git
 [submodule "pack/shinthirty/start/textobj-between"]
 	path = pack/shinthirty/start/textobj-between
 	url = git@github.com:thinca/vim-textobj-between.git
@@ -148,3 +145,9 @@
 [submodule "pack/shinthirty/start/textobj-quote"]
 	path = pack/shinthirty/start/textobj-quote
 	url = git@github.com:preservim/vim-textobj-quote.git
+[submodule "pack/shinthirty/start/startify"]
+	path = pack/shinthirty/start/startify
+	url = git@github.com:mhinz/vim-startify.git
+[submodule "pack/shinthirty/start/mergetool"]
+	path = pack/shinthirty/start/mergetool
+	url = git@github.com:samoshkin/vim-mergetool.git
