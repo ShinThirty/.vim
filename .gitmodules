@@ -46,8 +46,8 @@
 [submodule "pack/shinthirty/start/gruvbox"]
 	path = pack/shinthirty/start/gruvbox
 	url = git@github.com:morhetz/gruvbox.git
-[submodule "pack/shinthirty/start/tmuxline"]
-	path = pack/shinthirty/start/tmuxline
+[submodule "pack/shinthirty/opt/tmuxline"]
+	path = pack/shinthirty/opt/tmuxline
 	url = git@github.com:edkolev/tmuxline.vim.git
 [submodule "pack/shinthirty/start/healthcheck"]
 	path = pack/shinthirty/start/healthcheck
