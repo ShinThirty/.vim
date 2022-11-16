@@ -151,3 +151,6 @@
 [submodule "pack/shinthirty/start/mergetool"]
 	path = pack/shinthirty/start/mergetool
 	url = git@github.com:samoshkin/vim-mergetool.git
+[submodule "pack/shinthirty/start/better-whitespace"]
+	path = pack/shinthirty/start/better-whitespace
+	url = git@github.com:ntpeters/vim-better-whitespace.git
