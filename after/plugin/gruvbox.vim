@@ -1,8 +1,9 @@
-nnoremap <silent> [oh :call gruvbox#hls_show()<CR>
-nnoremap <silent> ]oh :call gruvbox#hls_hide()<CR>
-nnoremap <silent> coh :call gruvbox#hls_toggle()<CR>
+nnoremap <silent><leader>l :call gruvbox#hls_hide()<CR>
 
 nnoremap * :let @/ = ""<CR>:call gruvbox#hls_show()<CR>*
+nnoremap # :let @/ = ""<CR>:call gruvbox#hls_show()<CR>#
+nnoremap g* :let @/ = ""<CR>:call gruvbox#hls_show()<CR>g*
+nnoremap g# :let @/ = ""<CR>:call gruvbox#hls_show()<CR>g#
 nnoremap / :let @/ = ""<CR>:call gruvbox#hls_show()<CR>/
 nnoremap ? :let @/ = ""<CR>:call gruvbox#hls_show()<CR>?
 

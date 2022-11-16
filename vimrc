@@ -13,6 +13,8 @@ set background=dark
 set backspace=2                                              " Fix broken backspace in some setups
 set backupcopy=yes                                           " see :help crontab
 set clipboard=unnamed                                        " yank and paste with the system clipboard
+set cursorline
+set completeopt=menu,menuone,noselect
 set directory-=.                                             " don't store swapfiles in the current directory
 set expandtab                                                " expand tabs to spaces
 set ignorecase                                               " case-insensitive search
@@ -75,11 +77,6 @@ let g:bufferline_echo = 0
 
 " makes highlighted yank persistent
 let g:highlightedyank_highlight_duration = 1000
-
-" Start interactive EasyAlign in visual mode (e.g. vipgA)
-xnoremap gA <Plug>(EasyAlign)
-" Start interactive EasyAlign for a motion/text object (e.g. gAip)
-nnoremap gA <Plug>(EasyAlign)
 
 augroup ftdetect_general
   autocmd!
