@@ -154,3 +154,18 @@
 [submodule "pack/shinthirty/start/better-whitespace"]
 	path = pack/shinthirty/start/better-whitespace
 	url = git@github.com:ntpeters/vim-better-whitespace.git
+[submodule "pack/ui/start/tagbar"]
+	path = pack/ui/start/tagbar
+	url = git@github.com:preservim/tagbar.git
+[submodule "pack/ui/start/undotree"]
+	path = pack/ui/start/undotree
+	url = git@github.com:mbbill/undotree.git
+[submodule "pack/ui/start/dirvish"]
+	path = pack/ui/start/dirvish
+	url = git@github.com:justinmk/vim-dirvish.git
+[submodule "pack/ui/start/flog"]
+	path = pack/ui/start/flog
+	url = git@github.com:rbong/vim-flog.git
+[submodule "pack/util/start/eunuch"]
+	path = pack/util/start/eunuch
+	url = git@github.com:tpope/vim-eunuch.git
