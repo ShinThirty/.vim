@@ -172,3 +172,6 @@
 [submodule "pack/search/start/fzf-vim"]
 	path = pack/search/start/fzf-vim
 	url = git@github.com:junegunn/fzf.vim.git
+[submodule "pack/shinthirty/start/vim-go"]
+	path = pack/shinthirty/start/vim-go
+	url = git@github.com:fatih/vim-go.git
