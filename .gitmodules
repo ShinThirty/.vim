@@ -19,9 +19,6 @@
 [submodule "pack/ultima/start/devicons"]
 	path = pack/ultima/start/devicons
 	url = git@github.com:ryanoasis/vim-devicons.git
-[submodule "pack/shinthirty/start/bufferline"]
-	path = pack/shinthirty/start/bufferline
-	url = git@github.com:bling/vim-bufferline.git
 [submodule "pack/shinthirty/start/textobj-user"]
 	path = pack/shinthirty/start/textobj-user
 	url = git@github.com:kana/vim-textobj-user.git
@@ -43,8 +40,8 @@
 [submodule "pack/shinthirty/start/easy-align"]
 	path = pack/shinthirty/start/easy-align
 	url = git@github.com:junegunn/vim-easy-align.git
-[submodule "pack/shinthirty/start/gruvbox"]
-	path = pack/shinthirty/start/gruvbox
+[submodule "pack/colorscheme/opt/gruvbox"]
+	path = pack/colorscheme/opt/gruvbox
 	url = git@github.com:morhetz/gruvbox.git
 [submodule "pack/shinthirty/opt/tmuxline"]
 	path = pack/shinthirty/opt/tmuxline
@@ -166,6 +163,6 @@
 [submodule "pack/ui/start/flog"]
 	path = pack/ui/start/flog
 	url = git@github.com:rbong/vim-flog.git
-[submodule "pack/util/start/eunuch"]
-	path = pack/util/start/eunuch
+[submodule "pack/shinthirty/start/eunuch"]
+	path = pack/shinthirty/start/eunuch
 	url = git@github.com:tpope/vim-eunuch.git

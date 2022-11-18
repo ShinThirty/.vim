@@ -66,12 +66,6 @@ tnoremap <C-k> <C-\><C-N><C-w>k
 tnoremap <C-l> <C-\><C-N><C-w>l
 tnoremap <expr> <C-R> '<C-\><C-N>"'.nr2char(getchar()).'pi'
 
-" let airline use powerline fonts
-let g:airline_powerline_fonts = 1
-
-" don't let bufferline echo to the command bar
-let g:bufferline_echo = 0
-
 " makes highlighted yank persistent
 let g:highlightedyank_highlight_duration = 1000
 

@@ -1,3 +1,5 @@
+packadd! gruvbox
+
 nnoremap <silent><leader>l :call gruvbox#hls_hide()<CR>
 
 nnoremap * :let @/ = ""<CR>:call gruvbox#hls_show()<CR>*
