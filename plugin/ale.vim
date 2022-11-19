@@ -1,6 +1,3 @@
-" Enable ALE completion support
-let g:ale_completion_enabled = 1
-
 " Use a floating window for ale's preview window
 let g:ale_floating_preview = 1
 

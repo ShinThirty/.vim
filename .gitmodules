@@ -178,3 +178,24 @@
 [submodule "pack/code/start/ale"]
 	path = pack/code/start/ale
 	url = git@github.com:dense-analysis/ale.git
+[submodule "pack/shinthirty/start/ultisnips"]
+	path = pack/shinthirty/start/ultisnips
+	url = git@github.com:SirVer/ultisnips.git
+[submodule "pack/shinthirty/start/snippets"]
+	path = pack/shinthirty/start/snippets
+	url = git@github.com:honza/vim-snippets.git
+[submodule "pack/comp/start/asyncomplete"]
+	path = pack/comp/start/asyncomplete
+	url = git@github.com:prabirshrestha/asyncomplete.vim.git
+[submodule "pack/comp/start/asyncomplete-look"]
+	path = pack/comp/start/asyncomplete-look
+	url = git@github.com:hiterm/asyncomplete-look.git
+[submodule "pack/comp/start/asyncomplete-buffer"]
+	path = pack/comp/start/asyncomplete-buffer
+	url = git@github.com:prabirshrestha/asyncomplete-buffer.vim.git
+[submodule "pack/comp/start/asyncomplete-ultisnips"]
+	path = pack/comp/start/asyncomplete-ultisnips
+	url = git@github.com:prabirshrestha/asyncomplete-ultisnips.vim.git
+[submodule "pack/comp/start/asyncomplete-file"]
+	path = pack/comp/start/asyncomplete-file
+	url = git@github.com:prabirshrestha/asyncomplete-file.vim.git

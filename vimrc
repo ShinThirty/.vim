@@ -12,9 +12,9 @@ set autoread                                                 " reload files when
 set background=dark
 set backspace=2                                              " Fix broken backspace in some setups
 set backupcopy=yes                                           " see :help crontab
+set belloff+=ctrlg                                           " If Vim beeps during completion
 set clipboard=unnamed                                        " yank and paste with the system clipboard
 set cursorline
-set completeopt=menu,menuone,popup,noselect,noinsert
 set directory-=.                                             " don't store swapfiles in the current directory
 set expandtab                                                " expand tabs to spaces
 set ignorecase                                               " case-insensitive search
