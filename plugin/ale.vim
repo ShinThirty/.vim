@@ -1,8 +1,11 @@
 " Use a floating window for ale's preview window
 let g:ale_floating_preview = 1
 
-" Only run linters named in ale_linters settings.
+" Only run linters named in ale_linters settings
 let g:ale_linters_explicit = 1
+
+" Hints and suggestion from LSP servers and tsserver will be shown
+let g:ale_lsp_suggestions = 1
 
 " Global fixers
 let g:ale_fixers = ['remove_trailing_lines', 'trim_whitespace']
