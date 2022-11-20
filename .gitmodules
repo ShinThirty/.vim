@@ -175,8 +175,8 @@
 [submodule "pack/shinthirty/start/vim-go"]
 	path = pack/shinthirty/start/vim-go
 	url = git@github.com:fatih/vim-go.git
-[submodule "pack/code/start/ale"]
-	path = pack/code/start/ale
+[submodule "pack/code/opt/ale"]
+	path = pack/code/opt/ale
 	url = git@github.com:dense-analysis/ale.git
 [submodule "pack/shinthirty/start/ultisnips"]
 	path = pack/shinthirty/start/ultisnips
@@ -184,8 +184,8 @@
 [submodule "pack/shinthirty/start/snippets"]
 	path = pack/shinthirty/start/snippets
 	url = git@github.com:honza/vim-snippets.git
-[submodule "pack/comp/start/asyncomplete"]
-	path = pack/comp/start/asyncomplete
+[submodule "pack/comp/opt/asyncomplete"]
+	path = pack/comp/opt/asyncomplete
 	url = git@github.com:prabirshrestha/asyncomplete.vim.git
 [submodule "pack/comp/start/asyncomplete-look"]
 	path = pack/comp/start/asyncomplete-look

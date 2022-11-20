@@ -1,3 +1,11 @@
+if &diff || exists('g:__loaded_ale')
+  finish
+endif
+let g:__loaded_ale = 1
+
+" Load ALE
+packadd ale
+
 " Use a floating window for ale's preview window
 let g:ale_floating_preview = 1
 

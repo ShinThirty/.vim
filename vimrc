@@ -35,9 +35,15 @@ set updatetime=100
 set wildignore=log/**,node_modules/**,target/**,tmp/**,*.rbc
 set wildmenu                                                 " show a navigable menu for tab completion
 set wildmode=longest,list,full
+
+" Enable italic text
+if &t_Co >= 256 || has('gui_running')
+  let &t_8f="\<Esc>[38;2;%lu;%lu;%lum"
+  let &t_8b="\<Esc>[48;2;%lu;%lu;%lum"
+endif
+
+" Use 24-bit true colors
 if (has('termguicolors'))
-  let &t_8f = "\<Esc>[38;2;%lu;%lu;%lum"
-  let &t_8b = "\<Esc>[48;2;%lu;%lu;%lum"
   set termguicolors
 endif
 
@@ -48,23 +54,12 @@ if exists('$TMUX')  " Support resizing in tmux
 endif
 
 " keyboard shortcuts
+nnoremap <Space> <Nop>
 let mapleader = ' '
-nnoremap <C-h> <C-w>h
-nnoremap <C-j> <C-w>j
-nnoremap <C-k> <C-w>k
-nnoremap <C-l> <C-w>l
-inoremap <C-h> <C-\><C-N><C-w>h
-inoremap <C-j> <C-\><C-N><C-w>j
-inoremap <C-k> <C-\><C-N><C-w>k
-inoremap <C-l> <C-\><C-N><C-w>l
 nnoremap <leader><leader>v :source $MYVIMRC<CR>:exe ":echo 'Configuration is reloaded'"<CR>
 
 " embedded terminal configurations
 tnoremap <Esc> <C-\><C-N>
-tnoremap <C-h> <C-\><C-N><C-w>h
-tnoremap <C-j> <C-\><C-N><C-w>j
-tnoremap <C-k> <C-\><C-N><C-w>k
-tnoremap <C-l> <C-\><C-N><C-w>l
 tnoremap <expr> <C-R> '<C-\><C-N>"'.nr2char(getchar()).'pi'
 
 " makes highlighted yank persistent
@@ -82,13 +77,6 @@ augroup ftdetect_general
 
   " gitconfig is gitconfig
   autocmd BufRead,BufNewFile gitconfig set filetype=gitconfig
-augroup END
-
-augroup window_size_adjustment
-  autocmd!
-
-  " automatically rebalance windows on vim resize
-  autocmd VimResized * :wincmd =
 augroup END
 
 " don't copy the contents of an overwritten selection.
