@@ -5,6 +5,10 @@ let g:__loaded_asyncomplete = 1
 
 " Load asyncomplete
 packadd asyncomplete
+packadd asyncomplete-look
+packadd asyncomplete-buffer
+packadd asyncomplete-ultisnips
+packadd asyncomplete-file
 
 " Allow modifying the completeopt variable, or it will be overridden all the time
 let g:asyncomplete_auto_completeopt = 0

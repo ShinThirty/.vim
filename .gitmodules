@@ -187,15 +187,15 @@
 [submodule "pack/comp/opt/asyncomplete"]
 	path = pack/comp/opt/asyncomplete
 	url = git@github.com:prabirshrestha/asyncomplete.vim.git
-[submodule "pack/comp/start/asyncomplete-look"]
-	path = pack/comp/start/asyncomplete-look
+[submodule "pack/comp/opt/asyncomplete-look"]
+	path = pack/comp/opt/asyncomplete-look
 	url = git@github.com:hiterm/asyncomplete-look.git
-[submodule "pack/comp/start/asyncomplete-buffer"]
-	path = pack/comp/start/asyncomplete-buffer
+[submodule "pack/comp/opt/asyncomplete-buffer"]
+	path = pack/comp/opt/asyncomplete-buffer
 	url = git@github.com:prabirshrestha/asyncomplete-buffer.vim.git
-[submodule "pack/comp/start/asyncomplete-ultisnips"]
-	path = pack/comp/start/asyncomplete-ultisnips
+[submodule "pack/comp/opt/asyncomplete-ultisnips"]
+	path = pack/comp/opt/asyncomplete-ultisnips
 	url = git@github.com:prabirshrestha/asyncomplete-ultisnips.vim.git
-[submodule "pack/comp/start/asyncomplete-file"]
-	path = pack/comp/start/asyncomplete-file
+[submodule "pack/comp/opt/asyncomplete-file"]
+	path = pack/comp/opt/asyncomplete-file
 	url = git@github.com:prabirshrestha/asyncomplete-file.vim.git
