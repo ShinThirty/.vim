@@ -1,12 +1,3 @@
-nnoremap <silent><leader>l :call gruvbox#hls_hide()<CR>
-
-nnoremap * :let @/ = ""<CR>:call gruvbox#hls_show()<CR>*
-nnoremap # :let @/ = ""<CR>:call gruvbox#hls_show()<CR>#
-nnoremap g* :let @/ = ""<CR>:call gruvbox#hls_show()<CR>g*
-nnoremap g# :let @/ = ""<CR>:call gruvbox#hls_show()<CR>g#
-nnoremap / :let @/ = ""<CR>:call gruvbox#hls_show()<CR>/
-nnoremap ? :let @/ = ""<CR>:call gruvbox#hls_show()<CR>?
-
 " Change highlight groups for diff mode
 hi! clear DiffChange
 hi! clear DiffText

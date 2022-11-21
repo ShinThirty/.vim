@@ -211,3 +211,6 @@
 [submodule "pack/ui/start/vista"]
 	path = pack/ui/start/vista
 	url = git@github.com:liuchengxu/vista.vim.git
+[submodule "pack/ui/start/qf"]
+	path = pack/ui/start/qf
+	url = git@github.com:romainl/vim-qf.git

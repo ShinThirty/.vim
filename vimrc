@@ -12,8 +12,6 @@ set backupcopy=yes                                           " see :help crontab
 set clipboard=unnamed                                        " yank and paste with the system clipboard
 set cursorline
 set directory-=.                                             " don't store swapfiles in the current directory
-set ignorecase                                               " case-insensitive search
-set incsearch                                                " search as you type
 set hidden
 set laststatus=2                                             " always show statusline
 set list                                                     " show trailing whitespace
@@ -22,7 +20,6 @@ set number                                                   " show line numbers
 set ruler                                                    " show where you are
 set scrolloff=3                                              " show context above/below cursorline
 set showcmd
-set smartcase                                                " case-sensitive search if any caps
 set updatetime=100
 
 " Enable basic mouse behavior such as resizing buffers.

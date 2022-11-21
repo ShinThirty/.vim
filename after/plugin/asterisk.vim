@@ -1,4 +1,4 @@
-xmap *  <Plug>(asterisk-z*)
-xmap #  <Plug>(asterisk-z#)
-xmap g* <Plug>(asterisk-gz*)
-xmap g# <Plug>(asterisk-gz#)
+map *  <Plug>(asterisk-z*)
+map #  <Plug>(asterisk-z#)
+map g* <Plug>(asterisk-gz*)
+map g# <Plug>(asterisk-gz#)

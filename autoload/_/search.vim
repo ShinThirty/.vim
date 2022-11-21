@@ -41,8 +41,8 @@ function _#search#build_search_command(context, text, run_immediately)
 endfunction
 
 " To be used as operatorfunc
-function _#search#search_from_textobj()
-  let selection = _#util#get_selected_text(visualmode())
+function _#search#search_from_textobj(type)
+  let selection = _#util#get_selected_text(a:type)
 
   call _#search#build_search_command('selection', selection, 0)
 endfunction
