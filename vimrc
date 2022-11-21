@@ -1,6 +1,3 @@
-set encoding=utf-8
-scriptencoding utf-8
-
 " enable syntax highlighting
 syntax enable
 
@@ -9,18 +6,10 @@ filetype plugin indent on
 
 set autoread                                                 " reload files when changed on disk, i.e. via `git checkout`
 set backupcopy=yes                                           " see :help crontab
-set clipboard=unnamed                                        " yank and paste with the system clipboard
-set cursorline
 set directory-=.                                             " don't store swapfiles in the current directory
-set hidden
 set laststatus=2                                             " always show statusline
-set list                                                     " show trailing whitespace
-set listchars=tab:▸\ ,trail:▫
-set number                                                   " show line numbers
 set ruler                                                    " show where you are
-set scrolloff=3                                              " show context above/below cursorline
 set showcmd
-set updatetime=100
 
 " Enable basic mouse behavior such as resizing buffers.
 set mouse=a
@@ -37,9 +26,6 @@ nnoremap <leader><leader>v :source $MYVIMRC<CR>:exe ":echo 'Configuration is rel
 tnoremap <Esc> <C-\><C-N>
 tnoremap <expr> <C-R> '<C-\><C-N>"'.nr2char(getchar()).'pi'
 
-" makes highlighted yank persistent
-let g:highlightedyank_highlight_duration = 1000
-
 augroup ftdetect_general
   autocmd!
 
@@ -53,9 +39,6 @@ augroup ftdetect_general
   " gitconfig is gitconfig
   autocmd BufRead,BufNewFile gitconfig set filetype=gitconfig
 augroup END
-
-" don't copy the contents of an overwritten selection.
-vnoremap p "_dP
 
 " Change cursor shape in different modes
 let &t_SI = "\<Esc>[6 q"

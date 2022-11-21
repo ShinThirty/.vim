@@ -17,9 +17,6 @@ set completeopt=menu,menuone,popup,noselect,noinsert
 " If Vim beeps during completion
 set belloff+=ctrlg
 
-" Don't give completion related messages
-set shortmess+=c
-
 " Setup sources
 augroup completion_source
   autocmd!

@@ -214,3 +214,12 @@
 [submodule "pack/ui/start/qf"]
 	path = pack/ui/start/qf
 	url = git@github.com:romainl/vim-qf.git
+[submodule "pack/session/start/obsession"]
+	path = pack/session/start/obsession
+	url = git@github.com:tpope/vim-obsession.git
+[submodule "pack/shinthirty/start/yoink"]
+	path = pack/shinthirty/start/yoink
+	url = git@github.com:svermeulen/vim-yoink.git
+[submodule "pack/ui/start/CursorLineCurrentWindow"]
+	path = pack/ui/start/CursorLineCurrentWindow
+	url = git@github.com:inkarkat/vim-CursorLineCurrentWindow.git
