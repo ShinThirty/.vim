@@ -14,6 +14,9 @@ packadd asyncomplete-file
 let g:asyncomplete_auto_completeopt = 0
 set completeopt=menu,menuone,popup,noselect,noinsert
 
+" If Vim beeps during completion
+set belloff+=ctrlg
+
 " Don't give completion related messages
 set shortmess+=c
 
@@ -53,4 +56,19 @@ augroup END
 " Tab completion
 inoremap <expr> <Tab>   pumvisible() ? "\<C-n>" : "\<Tab>"
 inoremap <expr> <S-Tab> pumvisible() ? "\<C-p>" : "\<S-Tab>"
-inoremap <expr> <cr>    pumvisible() ? asyncomplete#close_popup() : "\<cr>"
+
+" Smart <CR> logic
+inoremap <expr> <CR> <SID>SmartCR()
+
+function s:SmartCR()
+  if pumvisible()
+    return asyncomplete#close_popup()
+  endif
+
+  if delimitMate#WithinEmptyPair()
+    call feedkeys("\<Plug>delimitMateCR")
+    return ''
+  endif
+
+  return "\<CR>"
+endfunction

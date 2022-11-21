@@ -16,8 +16,8 @@
 [submodule "pack/shinthirty/start/commentary"]
 	path = pack/shinthirty/start/commentary
 	url = git@github.com:tpope/vim-commentary.git
-[submodule "pack/ultima/start/devicons"]
-	path = pack/ultima/start/devicons
+[submodule "pack/ui/opt/devicons"]
+	path = pack/ui/opt/devicons
 	url = git@github.com:ryanoasis/vim-devicons.git
 [submodule "pack/shinthirty/start/textobj-user"]
 	path = pack/shinthirty/start/textobj-user
@@ -112,9 +112,6 @@
 [submodule "pack/shinthirty/start/textobj-line"]
 	path = pack/shinthirty/start/textobj-line
 	url = git@github.com:kana/vim-textobj-line.git
-[submodule "pack/shinthirty/start/textobj-matchit"]
-	path = pack/shinthirty/start/textobj-matchit
-	url = git@github.com:adriaanzon/vim-textobj-matchit.git
 [submodule "pack/shinthirty/start/textobj-parameter"]
 	path = pack/shinthirty/start/textobj-parameter
 	url = git@github.com:sgur/vim-textobj-parameter.git
@@ -151,9 +148,6 @@
 [submodule "pack/shinthirty/start/better-whitespace"]
 	path = pack/shinthirty/start/better-whitespace
 	url = git@github.com:ntpeters/vim-better-whitespace.git
-[submodule "pack/ui/start/tagbar"]
-	path = pack/ui/start/tagbar
-	url = git@github.com:preservim/tagbar.git
 [submodule "pack/ui/start/undotree"]
 	path = pack/ui/start/undotree
 	url = git@github.com:mbbill/undotree.git
@@ -199,3 +193,21 @@
 [submodule "pack/comp/opt/asyncomplete-file"]
 	path = pack/comp/opt/asyncomplete-file
 	url = git@github.com:prabirshrestha/asyncomplete-file.vim.git
+[submodule "pack/edit/start/delimitMate"]
+	path = pack/edit/start/delimitMate
+	url = git@github.com:Raimondi/delimitMate.git
+[submodule "pack/edit/start/cleverf"]
+	path = pack/edit/start/cleverf
+	url = git@github.com:rhysd/clever-f.vim.git
+[submodule "pack/search/start/fzf-mru"]
+	path = pack/search/start/fzf-mru
+	url = git@github.com:pbogut/fzf-mru.vim.git
+[submodule "pack/edit/start/matchup"]
+	path = pack/edit/start/matchup
+	url = git@github.com:andymass/vim-matchup.git
+[submodule "pack/project/start/rooter"]
+	path = pack/project/start/rooter
+	url = git@github.com:airblade/vim-rooter.git
+[submodule "pack/ui/start/vista"]
+	path = pack/ui/start/vista
+	url = git@github.com:liuchengxu/vista.vim.git
