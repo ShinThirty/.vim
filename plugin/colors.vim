@@ -1,6 +1,7 @@
 " Run 'after/colors/{colorscheme}.vim' for color scheme configuration
 " This file would run after 'colorscheme <scheme>' command
 augroup colorscheme_user
+  autocmd!
   autocmd ColorScheme * execute 'runtime after/colors/'. expand('<amatch>') .'.vim'
 augroup END
 

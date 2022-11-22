@@ -1,6 +1,6 @@
 " Remember cursor position before running quickfix cmd
 " Disable folding
-function _#qfloc#on_enter(list_type)
+function! _#qfloc#on_enter(list_type) abort
   " Do nothing, when we're already in quickfix list
   if &filetype ==# 'qf'
     return
@@ -16,7 +16,7 @@ function _#qfloc#on_enter(list_type)
 endfunction
 
 " Get back to cursor position before quickfix command was executed
-function _#qfloc#quit(list_type)
+function! _#qfloc#quit(list_type) abort
   " First, remove focus from quickfix list
   if &filetype ==# 'qf'
     wincmd p
@@ -45,7 +45,7 @@ function _#qfloc#quit(list_type)
 endfunction
 
 " Navigate thru lists, open closed folds, and recenter screen
-function _#qfloc#navigate(command)
+function! _#qfloc#navigate(command) abort
   try
     exe a:command
   catch /E553/
@@ -66,7 +66,7 @@ function _#qfloc#navigate(command)
 endfunction
 
 " Removes item under the cursor from quickfix/location list and reloads it
-function _#qfloc#remove_line()
+function! _#qfloc#remove_line() abort
   let list_type = qf#IsLocWindowOpen(0) ? 'loc' : 'qf'
 
   if list_type ==# 'qf'
@@ -114,7 +114,7 @@ function _#qfloc#remove_line()
 endfunction
 
 " Populate quickfix list with selected files
-function! _#qfloc#build_quickfix_list(lines)
+function! _#qfloc#build_quickfix_list(lines) abort
   " Remember location to get back to after we're done with quickfix list
   normal mQ
 

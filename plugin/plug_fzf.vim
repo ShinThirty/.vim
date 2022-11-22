@@ -49,7 +49,6 @@ imap <c-x><c-l> <plug>(fzf-complete-buffer-line)
 
 " Mappings
 nnoremap <silent> <leader>ff :FzfFiles<CR>
-nnoremap <silent> <leader>fF :FzfFiles /<CR>
 nnoremap <silent> <leader>fp :FzfMru<CR>
 nnoremap <silent> <leader>fb  :FzfBuffers<CR>
 nnoremap <silent> <leader>fgl :FzfBLines<CR>
@@ -61,7 +60,7 @@ nnoremap <silent> <leader>f} :FzfTags<CR>
 nnoremap <silent> <F1> :FzfHelptags<CR>
 inoremap <silent> <F1> <ESC>:FzfHelptags<CR>
 cnoremap <silent> <expr> <C-r> getcmdtype() == ":" ? "<C-u>:FzfHistory:\<CR>" : "\<ESC>:FzfHistory/\<CR>"
-cnoremap <silent> <C-_> <C-u>:FzfCommands<CR>
+cnoremap <silent> <C-;> <C-u>:FzfCommands<CR>
 
 " MRU files. Adopted from 'pbogut/fzf-mru.vim'
 " Native's "v:oldfiles" does not work, since v:oldfiles is read only on Vim startup

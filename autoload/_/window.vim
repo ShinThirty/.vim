@@ -1,5 +1,5 @@
 " Smart quit window logic
-function _#window#QuitWindow()
+function! _#window#QuitWindow() abort
   " If we're in merge mode, exit it
   if get(g:, 'mergetool_in_merge_mode', 0)
     call mergetool#stop()
@@ -27,7 +27,7 @@ function _#window#QuitWindow()
 endfunction
 
 " Close list of windows
-function s:CloseEachWindow(windows)
+function! s:CloseEachWindow(windows) abort
   " Reverse sort window numbers, start closing from the highest window number: 3,2,1
   " This is to ensure window numbers are not shifted while closing
   for _win in sort(copy(a:windows), {a, b -> b - a})

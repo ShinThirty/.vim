@@ -20,10 +20,6 @@ tnoremap <C-l> <C-\><C-N><C-w>l
 " Use <Bslash> instead of <C-w>, which is tough to type
 nmap <Bslash> <C-w>
 
-" Splits
-set splitbelow
-set splitright
-
 " Maximize split
 " Use '<C-w>=' to make window sizes equal back
 nnoremap <C-w><Bslash> <C-w>_<C-w>\|

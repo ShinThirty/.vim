@@ -1,5 +1,5 @@
 " Get visually selected text based on given visualMode
-function! _#util#get_selected_text(visualmode)
+function! _#util#get_selected_text(visualmode) abort
   let saved_unnamed_register = @@
   if a:visualmode ==# 'v' || a:visualmode ==# 'V'
     normal! `<v`>y
@@ -16,7 +16,7 @@ endfunction
 
 " Trim each path segment down to 3 characters except the last one
 " /this/is/very/loooooong/directory/index.js -> /thi~/is/ver~/loo~/dir~/index.js
-function! _#util#shorten_file_path(path)
+function! _#util#shorten_file_path(path) abort
   let subs = split(a:path, '/')
   let result = ''
   let i = 1
@@ -33,18 +33,18 @@ function! _#util#shorten_file_path(path)
 endfunction
 
 " Echo warning message with highlighting enabled
-function _#util#echo_warning(message)
+function! _#util#echo_warning(message) abort
   echohl WarningMsg
   echo a:message
   echohl None
 endfunction
 
-function _#util#Noop()
+function! _#util#Noop() abort
 endfunction
 
 " Resolves variable value respecting window->buffer->global hierarchy
 " If var does not exist at any level, returns user-provided fallback value
-function _#util#get_var(...)
+function! _#util#get_var(...) abort
   let varName = a:1
 
   if exists('w:' . varName)

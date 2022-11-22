@@ -1,10 +1,10 @@
 " Directory storing session files
-function! _#session#GetSessionDir()
+function! _#session#GetSessionDir() abort
   return g:session_dir . getcwd()
 endfunction
 
 " Create new session
-function! _#session#SessionCreate()
+function! _#session#SessionCreate() abort
   let l:sessiondir = _#session#GetSessionDir()
   if !isdirectory(l:sessiondir)
     call mkdir(l:sessiondir, 'p', 0700)
@@ -13,7 +13,7 @@ function! _#session#SessionCreate()
 endfunction
 
 " Loads a session if it exists, and if not already within a session
-function! _#session#SessionLoad()
+function! _#session#SessionLoad() abort
   let l:sessionfile = _#session#GetSessionDir() . '/Session.vim'
   if filereadable(l:sessionfile) && ObsessionStatus() !=? '[$]'
     %bdelete
@@ -26,7 +26,7 @@ endfunction
 
 " Unload current session, stop tracking.
 " Do not remove underlying session file, so you can load session back later
-function! _#session#SessionUnload(shouldRemove)
+function! _#session#SessionUnload(shouldRemove) abort
   if ObsessionStatus() ==? '[$]'
     exe (a:shouldRemove ? 'Obsession!' : 'Obsession')
     silent! %bdelete

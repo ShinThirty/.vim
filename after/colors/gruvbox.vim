@@ -41,7 +41,7 @@ endif
 " - fzf#wrap translates this to a set of `--color` options
 let g:fzf_colors =
       \ { 'fg':      ['fg', 'Normal'],
-      \ 'preview-bg': ['bg', 'TerminalArgonaut'],
+      \ 'preview-bg': ['bg', 'Normal'],
       \ 'bg':      ['bg', 'Normal'],
       \ 'hl':      ['fg', 'Comment'],
       \ 'fg+':     ['fg', 'CursorLine', 'CursorColumn', 'Normal'],

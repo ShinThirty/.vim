@@ -1,12 +1,12 @@
 " Get list of all windows running in diff mode
-function! _#diff#GetDiffWindows()
+function! _#diff#GetDiffWindows() abort
   return filter(range(1, winnr('$')), { idx, val -> getwinvar(val, '&diff') })
 endfunction
 
 " In diff mode:
 " - Disable syntax highlighting
 " - Disable spell checking
-function _#diff#DetectDiffMode(timer)
+function! _#diff#DetectDiffMode(timer) abort
   " Finish earlier when inside terminal or popup, because changing windows is not allowed
   if index(['popup', 'terminal'], &buftype) != -1
     return

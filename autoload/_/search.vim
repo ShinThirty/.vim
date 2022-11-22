@@ -1,6 +1,6 @@
 " Initiate search, prepare command using selected backend and context for the search
 " Contexts are: word, selection, last search pattern
-function _#search#build_search_command(context, text, run_immediately)
+function! _#search#build_search_command(context, text, run_immediately) abort
   " Choose search backend: grep, Rg, ...
   let backend = _#search#ask_user_for_search_backend()
   if empty(backend)
@@ -41,14 +41,14 @@ function _#search#build_search_command(context, text, run_immediately)
 endfunction
 
 " To be used as operatorfunc
-function _#search#search_from_textobj(type)
+function! _#search#search_from_textobj(type) abort
   let selection = _#util#get_selected_text(a:type)
 
   call _#search#build_search_command('selection', selection, 0)
 endfunction
 
 " Escape unsafe characters in a search text
-function _#search#escape_search_text(text)
+function! _#search#escape_search_text(text) abort
   " Properly escape search text
   " Remove new lines (when several lines are visually selected)
   let l:text = substitute(a:text, '\n', '', 'g')
@@ -64,7 +64,7 @@ function _#search#escape_search_text(text)
 endfunction
 
 " Prompt user for search command
-function _#search#ask_user_for_search_backend()
+function! _#search#ask_user_for_search_backend() abort
   let search_choice = confirm('Choose search method: ', "&Grep\n&Rgi\nRg&l", 1)
   return search_choice == 1 ? 'Grep'
         \ : search_choice == 2 ? 'Rgi'
@@ -73,7 +73,7 @@ function _#search#ask_user_for_search_backend()
 endfunction
 
 " Ripgrep search
-function! _#search#search_fzf_ripgrep(query, fullscreen)
+function! _#search#search_fzf_ripgrep(query, fullscreen) abort
   let command_fmt = 'rg --column --line-number --no-heading --color=always --smart-case %s || true'
   let command = printf(command_fmt, a:query)
   call fzf#vim#grep(command, 1, fzf#vim#with_preview(), a:fullscreen)
@@ -81,7 +81,7 @@ endfunction
 
 " Ripgrep search, with instant query as you type. Fzf is used as a dummy
 " selector, not as a fuzzy finder
-function! _#search#search_fzf_ripgrep_instant(query, fullscreen)
+function! _#search#search_fzf_ripgrep_instant(query, fullscreen) abort
   let text_to_search = match(a:query, '--') >= 0 ?
         \ substitute(a:query, '\v.*--\s*', '', '') :
         \ a:query
@@ -96,7 +96,7 @@ function! _#search#search_fzf_ripgrep_instant(query, fullscreen)
 endfunction
 
 " Ripgrep search, but show only list of files (-l)
-function! _#search#search_fzf_ripgrep_list_files(query, fullscreen)
+function! _#search#search_fzf_ripgrep_list_files(query, fullscreen) abort
   let text_to_search = match(a:query, '--') >= 0 ?
         \ substitute(a:query, '\v.*--\s*', '', '') :
         \ a:query
@@ -110,7 +110,7 @@ function! _#search#search_fzf_ripgrep_list_files(query, fullscreen)
 endfunction
 
 " File-local search using word under the cursor, or recent selection
-function! _#search#search_from_context(direction, context)
+function! _#search#search_from_context(direction, context) abort
   let text = a:context ==# 'word' ? expand('<cword>') : _#util#get_selected_text(visualmode())
   let text = substitute(escape(text, a:direction . '\'), '\n', '\\n', 'g')
   let @/ = '\V' . text
