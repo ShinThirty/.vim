@@ -223,3 +223,6 @@
 [submodule "pack/ui/start/CursorLineCurrentWindow"]
 	path = pack/ui/start/CursorLineCurrentWindow
 	url = git@github.com:inkarkat/vim-CursorLineCurrentWindow.git
+[submodule "pack/ui/start/illuminate"]
+	path = pack/ui/start/illuminate
+	url = git@github.com:RRethy/vim-illuminate.git

@@ -88,18 +88,12 @@ function! s:on_search_cmdline_focus(enter)
     " Turn on hlsearch to highlight all matches during incremental search
     set hlsearch
 
-    " Use <C-j> and <C-k> to navigate through matches during incremental search instead of <C-d>,<C-t>
-    cmap <C-j> <C-g>
-    cmap <C-k> <C-t>
-
     " Detect when search is triggered by hooking into <CR>
     cmap <expr> <CR> "\<CR>" . (getcmdtype() =~ '[/?]' ? "<Plug>OnSearchCompleted" : "")
   else
     " On cmdline leave, rollback all changes and mappings
     set nohlsearch
 
-    cunmap <C-j>
-    cunmap <C-k>
     cunmap <CR>
   endif
 endfunction
