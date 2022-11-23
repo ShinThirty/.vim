@@ -1,20 +1,23 @@
+scriptencoding utf-8
+
 if &diff || exists('g:__loaded_lsp')
   finish
 endif
 let g:__loaded_lsp = 1
 
-" Load lsp
-packadd lsp
-packadd snippets
-packadd ultisnips
-packadd lsp-snippets
-packadd lsp-ultisnips
-
 " Lsp general configurations
-let g:lsp_diagnostics_float_cursor = 1
-let g:lsp_diagnostics_signs_priority = 11
 let g:lsp_format_sync_timeout = 1000
 let g:lsp_semantic_enabled = 1
+let g:lsp_ale_diagnostics_severity = 'hint'
+
+" Disable airline's native extension for lsp
+let g:airline#extensions#lsp#enabled = 0
+
+" ALE general configurations
+let g:ale_floating_preview = 1
+let g:ale_floating_window_border = ['│', '─', '╭', '╮', '╯', '╰', '│', '─']
+let g:ale_linters_explicit = 1
+let g:ale_fixers = {'*': ['remove_trailing_lines', 'trim_whitespace']}
 
 " If you want :UltiSnipsEdit to split your window.
 let g:UltiSnipsEditSplit                = 'vertical'
@@ -27,6 +30,15 @@ let g:UltiSnipsListSnippets             = '<c-x><c-s>'
 
 " Disable removing select mode mappings
 let g:UltiSnipsRemoveSelectModeMappings = 0
+
+" Load lsp and ALE
+packadd lsp
+packadd snippets
+packadd ultisnips
+packadd lsp-snippets
+packadd lsp-ultisnips
+packadd ale
+packadd lsp-ale
 
 " Call the lsp server on attach callback
 augroup lsp_install
@@ -42,6 +54,24 @@ augroup lsp_float_colours
         \ call setwinvar(lsp#document_hover_preview_winid(),
         \		       '&wincolor', 'PopupWindow')
 augroup END
+
+" ALE keymaps
+nmap <silent><leader><leader>F <Plug>(ale_fix)
+xmap <silent><leader><leader>F <Plug>(ale_fix)
+nmap <silent><leader>K <Plug>(ale_detail)
+nnoremap <silent><leader><leader>i :ALEInfo<Return>
+
+" bashls
+if executable('bash-language-server')
+  augroup lsp_register_bashls
+    autocmd!
+    autocmd User lsp_setup call lsp#register_server({
+          \   'name': 'bashls',
+          \   'cmd': {server_info->[&shell, &shellcmdflag, 'bash-language-server start']},
+          \   'allowlist': ['sh'],
+          \ })
+  augroup END
+endif
 
 " hls
 if executable('haskell-language-server-wrapper')

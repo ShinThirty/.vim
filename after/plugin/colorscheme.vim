@@ -1,7 +1,5 @@
 set background=dark
 
-packadd! gruvbox
-
 " Make sign column look like line number column
 let g:gruvbox_sign_column = 'dark0_hard'
 
@@ -13,4 +11,5 @@ let g:gruvbox_italic = 1
 
 " Apply a particular color scheme
 " This triggers 'autocmd ColorScheme' and sourcing of 'after/colors/{scheme}.vim'
+packadd! gruvbox
 colorscheme gruvbox

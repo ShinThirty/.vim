@@ -232,3 +232,9 @@
 [submodule "pack/code/opt/lsp-snippets"]
 	path = pack/code/opt/lsp-snippets
 	url = git@github.com:thomasfaingnaert/vim-lsp-snippets.git
+[submodule "pack/code/opt/ale"]
+	path = pack/code/opt/ale
+	url = git@github.com:dense-analysis/ale.git
+[submodule "pack/code/opt/lsp-ale"]
+	path = pack/code/opt/lsp-ale
+	url = git@github.com:rhysd/vim-lsp-ale.git

@@ -3,19 +3,19 @@ if &diff || exists('g:__loaded_asyncomplete')
 endif
 let g:__loaded_asyncomplete = 1
 
-" Load asyncomplete
-packadd asyncomplete
-packadd asyncomplete-lsp
-packadd asyncomplete-look
-packadd asyncomplete-buffer
-packadd asyncomplete-file
-
 " Allow modifying the completeopt variable, or it will be overridden all the time
 let g:asyncomplete_auto_completeopt = 0
 set completeopt=menu,menuone,popup,noselect,noinsert
 
 " If Vim beeps during completion
 set belloff+=ctrlg
+
+" Load asyncomplete
+packadd asyncomplete
+packadd asyncomplete-lsp
+packadd asyncomplete-look
+packadd asyncomplete-buffer
+packadd asyncomplete-file
 
 " Setup sources
 augroup completion_source
