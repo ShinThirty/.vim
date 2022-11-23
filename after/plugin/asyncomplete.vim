@@ -20,9 +20,6 @@ set belloff+=ctrlg
 " Setup sources
 augroup completion_source
   autocmd!
-  autocmd User asyncomplete_setup call asyncomplete#register_source(asyncomplete#sources#ale#get_source_options({
-        \ 'priority': 10,
-        \ }))
   autocmd User asyncomplete_setup call asyncomplete#register_source(asyncomplete#sources#buffer#get_source_options({
         \ 'name': 'buffer',
         \ 'allowlist': ['*'],

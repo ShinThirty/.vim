@@ -169,9 +169,6 @@
 [submodule "pack/shinthirty/start/vim-go"]
 	path = pack/shinthirty/start/vim-go
 	url = git@github.com:fatih/vim-go.git
-[submodule "pack/code/opt/ale"]
-	path = pack/code/opt/ale
-	url = git@github.com:dense-analysis/ale.git
 [submodule "pack/shinthirty/start/ultisnips"]
 	path = pack/shinthirty/start/ultisnips
 	url = git@github.com:SirVer/ultisnips.git
@@ -226,3 +223,6 @@
 [submodule "pack/ui/start/illuminate"]
 	path = pack/ui/start/illuminate
 	url = git@github.com:RRethy/vim-illuminate.git
+[submodule "pack/code/opt/lsp"]
+	path = pack/code/opt/lsp
+	url = git@github.com:prabirshrestha/vim-lsp.git
