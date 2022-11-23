@@ -169,14 +169,11 @@
 [submodule "pack/shinthirty/start/vim-go"]
 	path = pack/shinthirty/start/vim-go
 	url = git@github.com:fatih/vim-go.git
-[submodule "pack/code/opt/ale"]
-	path = pack/code/opt/ale
-	url = git@github.com:dense-analysis/ale.git
-[submodule "pack/shinthirty/start/ultisnips"]
-	path = pack/shinthirty/start/ultisnips
+[submodule "pack/code/opt/ultisnips"]
+	path = pack/code/opt/ultisnips
 	url = git@github.com:SirVer/ultisnips.git
-[submodule "pack/shinthirty/start/snippets"]
-	path = pack/shinthirty/start/snippets
+[submodule "pack/code/opt/snippets"]
+	path = pack/code/opt/snippets
 	url = git@github.com:honza/vim-snippets.git
 [submodule "pack/comp/opt/asyncomplete"]
 	path = pack/comp/opt/asyncomplete
@@ -187,9 +184,6 @@
 [submodule "pack/comp/opt/asyncomplete-buffer"]
 	path = pack/comp/opt/asyncomplete-buffer
 	url = git@github.com:prabirshrestha/asyncomplete-buffer.vim.git
-[submodule "pack/comp/opt/asyncomplete-ultisnips"]
-	path = pack/comp/opt/asyncomplete-ultisnips
-	url = git@github.com:prabirshrestha/asyncomplete-ultisnips.vim.git
 [submodule "pack/comp/opt/asyncomplete-file"]
 	path = pack/comp/opt/asyncomplete-file
 	url = git@github.com:prabirshrestha/asyncomplete-file.vim.git
@@ -226,3 +220,15 @@
 [submodule "pack/ui/start/illuminate"]
 	path = pack/ui/start/illuminate
 	url = git@github.com:RRethy/vim-illuminate.git
+[submodule "pack/code/opt/lsp"]
+	path = pack/code/opt/lsp
+	url = git@github.com:prabirshrestha/vim-lsp.git
+[submodule "pack/comp/opt/asyncomplete-lsp"]
+	path = pack/comp/opt/asyncomplete-lsp
+	url = git@github.com:prabirshrestha/asyncomplete-lsp.vim.git
+[submodule "pack/code/opt/lsp-ultisnips"]
+	path = pack/code/opt/lsp-ultisnips
+	url = git@github.com:thomasfaingnaert/vim-lsp-ultisnips.git
+[submodule "pack/code/opt/lsp-snippets"]
+	path = pack/code/opt/lsp-snippets
+	url = git@github.com:thomasfaingnaert/vim-lsp-snippets.git

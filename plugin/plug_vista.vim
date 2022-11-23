@@ -23,21 +23,15 @@ let g:vista_top_level_blink = [0, 0]
 
 " Universal ctags should be installed, not exuberant-ctags
 " A maintained ctags implementation https://github.com/universal-ctags/ctags
-" Use ctags provider by default, use 'ale' for a subset of file types
 let g:vista_default_executive = 'ctags'
 let g:vista_executive_for = {
-      \ 'javascript': 'ale',
-      \ 'typescript': 'ale',
-      \ 'javascriptreact': 'ale',
-      \ 'typescriptreact': 'ale',
-      \ 'json': 'ale',
-      \ 'vim': 'ale',
-      \ 'go': 'ale',
-      \ 'haskell': 'ale',
+      \ 'haskell': 'vim_lsp',
+      \ 'lhaskell': 'vim_lsp',
+      \ 'vim': 'vim_lsp',
       \ }
 
 " Backend fallbacks, only for 'Vista finder'
-let g:vista_finder_alternative_executives = ['ale', 'ctags']
+let g:vista_finder_alternative_executives = ['ctags']
 
 " Delays
 let g:vista_cursor_delay = 400

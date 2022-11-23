@@ -5,9 +5,9 @@ let g:__loaded_asyncomplete = 1
 
 " Load asyncomplete
 packadd asyncomplete
+packadd asyncomplete-lsp
 packadd asyncomplete-look
 packadd asyncomplete-buffer
-packadd asyncomplete-ultisnips
 packadd asyncomplete-file
 
 " Allow modifying the completeopt variable, or it will be overridden all the time
@@ -20,9 +20,6 @@ set belloff+=ctrlg
 " Setup sources
 augroup completion_source
   autocmd!
-  autocmd User asyncomplete_setup call asyncomplete#register_source(asyncomplete#sources#ale#get_source_options({
-        \ 'priority': 10,
-        \ }))
   autocmd User asyncomplete_setup call asyncomplete#register_source(asyncomplete#sources#buffer#get_source_options({
         \ 'name': 'buffer',
         \ 'allowlist': ['*'],
@@ -43,11 +40,6 @@ augroup completion_source
         \ 'allowlist': ['text', 'markdown'],
         \ 'completor': function('asyncomplete#sources#look#completor'),
         \ })
-  autocmd User asyncomplete_setup call asyncomplete#register_source(asyncomplete#sources#ultisnips#get_source_options({
-        \ 'name': 'ultisnips',
-        \ 'allowlist': ['*'],
-        \ 'completor': function('asyncomplete#sources#ultisnips#completor'),
-        \ }))
 augroup END
 
 " Tab completion
