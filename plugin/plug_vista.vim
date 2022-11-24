@@ -25,8 +25,10 @@ let g:vista_top_level_blink = [0, 0]
 " A maintained ctags implementation https://github.com/universal-ctags/ctags
 let g:vista_default_executive = 'ctags'
 let g:vista_executive_for = {
+      \ 'go': 'vim_lsp',
       \ 'haskell': 'vim_lsp',
       \ 'lhaskell': 'vim_lsp',
+      \ 'sh': 'vim_lsp',
       \ 'vim': 'vim_lsp',
       \ }
 

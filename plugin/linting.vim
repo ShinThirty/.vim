@@ -73,6 +73,36 @@ if executable('bash-language-server')
   augroup END
 endif
 
+" gopls
+if executable('gopls')
+  augroup lsp_register_gopls
+    au!
+    autocmd User lsp_setup call lsp#register_server({
+          \   'name': 'gopls',
+          \   'cmd': {server_info->['gopls', '-remote=auto']},
+          \   'initialization_options': {
+          \     'completeUnimported': v:true,
+          \     'matcher': 'fuzzy',
+          \     'ui.inlayhint.hints': {
+          \       'assignVariableTypes': v:true,
+          \       'compositeLiteralFields': v:true,
+          \       'compositeLiteralTypes': v:true,
+          \       'constantValues': v:true,
+          \       'functionTypeParameters': v:true,
+          \       'parameterNames': v:true,
+          \       'rangeVariableTypes': v:true,
+          \     },
+          \     'codelenses': {
+          \       'generate': v:true,
+          \       'test': v:true,
+          \       'run_vulncheck_exp': v:true,
+          \     },
+          \   },
+          \   'allowlist': ['go', 'gomod', 'gohtmltmpl', 'gotexttmpl'],
+          \ })
+  augroup END
+endif
+
 " hls
 if executable('haskell-language-server-wrapper')
   augroup lsp_register_hls
