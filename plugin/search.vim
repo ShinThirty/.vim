@@ -57,9 +57,11 @@ endfunction
 " <leader>/{motion}, use motion to select text to search
 nnoremap <silent> <leader>/ :set operatorfunc=_#search#search_from_textobj<CR>g@
 " Search for visual selection
-vnoremap <silent> <leader>/ :<C-u>call _#search#search_from_textobj(visualmode())<CR>
+xnoremap <silent> <leader>/ :<C-u>call _#search#search_from_textobj(visualmode())<CR>
 " Search for word under the cursor
 nnoremap <silent> <leader>/w :call _#search#build_search_command("word", expand('<cword>'), 0)<CR>
+" Search for WORD under the cursor
+nnoremap <silent> <leader>/W :call _#search#build_search_command("word", expand('<cWORD>'), 0)<CR>
 " Repeat buffer-local search project-wide
 nnoremap <silent> <leader>// :call _#search#build_search_command("search", @/, 0)<CR>
 " Get back to the location before the search started

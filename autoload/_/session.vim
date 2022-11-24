@@ -18,7 +18,7 @@ function! _#session#SessionLoad() abort
   if filereadable(l:sessionfile) && ObsessionStatus() !=? '[$]'
     %bdelete
     exe 'source ' . l:sessionfile
-    norm zvzz
+    normal! zvzz
   else
     echom 'No session loaded.'
   endif

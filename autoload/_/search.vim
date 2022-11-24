@@ -34,7 +34,7 @@ function! _#search#build_search_command(context, text, run_immediately) abort
   endif
 
   " Set global mark to easily get back after we're done with a search
-  normal mG
+  normal! mG
 
   " Put actual command in a command line
   call feedkeys(search_command, 'n')

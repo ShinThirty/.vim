@@ -56,10 +56,14 @@ augroup lsp_float_colours
 augroup END
 
 " ALE keymaps
-nmap <silent><leader><leader>F <Plug>(ale_fix)
-xmap <silent><leader><leader>F <Plug>(ale_fix)
-nmap <silent><leader>K <Plug>(ale_detail)
-nnoremap <silent><leader><leader>i :ALEInfo<Return>
+nmap <silent> [d <Plug>(ale_previous_wrap)
+nmap <silent> ]d <Plug>(ale_next_wrap)
+nmap <silent> [E <Plug>(ale_previous_wrap_error)
+nmap <silent> ]E <Plug>(ale_next_wrap_error)
+nmap <silent> <leader><leader>F <Plug>(ale_fix)
+xmap <silent> <leader><leader>F <Plug>(ale_fix)
+nmap <silent> <leader>K <Plug>(ale_detail)
+nnoremap <silent> <leader><leader>i :ALEInfo<CR>
 
 " bashls
 if executable('bash-language-server')
