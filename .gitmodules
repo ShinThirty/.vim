@@ -238,3 +238,9 @@
 [submodule "pack/code/opt/lsp-ale"]
 	path = pack/code/opt/lsp-ale
 	url = git@github.com:rhysd/vim-lsp-ale.git
+[submodule "pack/ui/start/goyo"]
+	path = pack/ui/start/goyo
+	url = git@github.com:junegunn/goyo.vim.git
+[submodule "pack/ui/start/limelight"]
+	path = pack/ui/start/limelight
+	url = git@github.com:junegunn/limelight.vim.git
