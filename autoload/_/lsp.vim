@@ -17,4 +17,6 @@ function! _#lsp#on_lsp_buffer_enabled() abort
   nmap <buffer> <leader><leader>r <Plug>(lsp-rename)
   nmap <buffer> <leader><leader>h <Plug>(lsp-signature-help)
   nmap <buffer> <leader>wss <Plug>(lsp-workspace-symbol)
+  nnoremap <buffer> <expr><c-d> lsp#scroll(+4)
+  nnoremap <buffer> <expr><c-u> lsp#scroll(-4)
 endfunction
