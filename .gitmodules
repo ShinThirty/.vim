@@ -244,3 +244,6 @@
 [submodule "pack/ui/start/limelight"]
 	path = pack/ui/start/limelight
 	url = git@github.com:junegunn/limelight.vim.git
+[submodule "pack/edit/start/csv"]
+	path = pack/edit/start/csv
+	url = git@github.com:chrisbra/csv.vim.git
