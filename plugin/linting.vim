@@ -107,6 +107,19 @@ if executable('gopls')
   augroup END
 endif
 
+" marksman
+if executable('marksman')
+  augroup lsp_register_marksman
+    au!
+    autocmd User lsp_setup call lsp#register_server({
+          \   'name': 'marksman',
+          \   'cmd': {server_info->['marksman', 'server']},
+          \   'initialization_options': {'diagnostics': 'true'},
+          \   'allowlist': ['markdown'],
+          \ })
+  augroup END
+endif
+
 " hls
 if executable('haskell-language-server-wrapper')
   augroup lsp_register_hls
