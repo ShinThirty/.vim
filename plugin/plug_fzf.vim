@@ -59,7 +59,7 @@ nnoremap <silent> <leader>f] :FzfBTags<CR>
 nnoremap <silent> <leader>f} :FzfTags<CR>
 nnoremap <silent> <F1> :FzfHelptags<CR>
 inoremap <silent> <F1> <ESC>:FzfHelptags<CR>
-cnoremap <silent> <expr> <C-r> getcmdtype() == ":" ? "<C-u>:FzfHistory:\<CR>" : "\<ESC>:FzfHistory/\<CR>"
+cnoremap <silent> <expr> <C-'> getcmdtype() == ":" ? "<C-u>:FzfHistory:\<CR>" : "\<ESC>:FzfHistory/\<CR>"
 cnoremap <silent> <C-;> <C-u>:FzfCommands<CR>
 
 " MRU files. Adopted from 'pbogut/fzf-mru.vim'

@@ -247,3 +247,6 @@
 [submodule "pack/edit/start/csv"]
 	path = pack/edit/start/csv
 	url = git@github.com:chrisbra/csv.vim.git
+[submodule "pack/edit/start/splitjoin"]
+	path = pack/edit/start/splitjoin
+	url = git@github.com:AndrewRadev/splitjoin.vim.git
