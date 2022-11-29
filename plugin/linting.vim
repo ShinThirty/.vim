@@ -7,6 +7,7 @@ let g:__loaded_lsp = 1
 
 " Lsp general configurations
 let g:lsp_format_sync_timeout = 1000
+let g:lsp_hover_ui = 'preview'
 let g:lsp_semantic_enabled = 1
 let g:lsp_ale_diagnostics_severity = 'hint'
 
@@ -14,8 +15,6 @@ let g:lsp_ale_diagnostics_severity = 'hint'
 let g:airline#extensions#lsp#enabled = 0
 
 " ALE general configurations
-let g:ale_floating_preview = 1
-let g:ale_floating_window_border = ['│', '─', '╭', '╮', '╯', '╰', '│', '─']
 let g:ale_linters_explicit = 1
 let g:ale_fixers = {'*': ['remove_trailing_lines', 'trim_whitespace']}
 
@@ -44,15 +43,6 @@ packadd lsp-ale
 augroup lsp_install
   au!
   autocmd User lsp_buffer_enabled call _#lsp#on_lsp_buffer_enabled()
-augroup END
-
-" Set popup window colorscheme
-highlight PopupWindow ctermbg=NONE guibg=NONE
-augroup lsp_float_colours
-  autocmd!
-  autocmd User lsp_float_opened
-        \ call setwinvar(lsp#document_hover_preview_winid(),
-        \		       '&wincolor', 'PopupWindow')
 augroup END
 
 " ALE keymaps
