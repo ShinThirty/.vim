@@ -138,6 +138,18 @@ if executable('haskell-language-server-wrapper')
   augroup END
 endif
 
+" pylsp
+if executable('pylsp')
+  augroup lsp_register_pylsp
+    au!
+    autocmd User lsp_setup call lsp#register_server({
+          \   'name': 'pylsp',
+          \   'cmd': {serverinfo->['pylsp']},
+          \   'allowlist': ['python'],
+          \ })
+  augroup END
+endif
+
 " vimls
 if executable('vim-language-server')
   augroup lsp_register_vimls
