@@ -149,21 +149,3 @@ if executable('pylsp')
           \ })
   augroup END
 endif
-
-" vimls
-if executable('vim-language-server')
-  augroup lsp_register_vimls
-    au!
-    autocmd User lsp_setup call lsp#register_server({
-          \   'name': 'vimls',
-          \   'cmd': {serverinfo->['vim-language-server', '--stdio']},
-          \   'initialization_options': {
-          \     'isNeovim': has('nvim'),
-          \     'vimruntime': $VIMRUNTIME,
-          \     'runtimepath': &rtp,
-          \     'iskeyword': &isk . ',:',
-          \     'diagnostic': {'enable': v:true}},
-          \   'allowlist': ['vim'],
-          \ })
-  augroup END
-endif
