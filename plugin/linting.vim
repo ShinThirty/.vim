@@ -10,9 +10,6 @@ let g:lsp_format_sync_timeout = 1000
 let g:lsp_semantic_enabled = 1
 let g:lsp_ale_diagnostics_severity = 'hint'
 
-" Disable airline's native extension for lsp
-let g:airline#extensions#lsp#enabled = 0
-
 " ALE general configurations
 let g:ale_floating_preview = 1
 let g:ale_floating_window_border = ['│', '─', '╭', '╮', '╯', '╰', '│', '─']
@@ -30,15 +27,6 @@ let g:UltiSnipsListSnippets             = '<c-x><c-s>'
 
 " Disable removing select mode mappings
 let g:UltiSnipsRemoveSelectModeMappings = 0
-
-" Load lsp and ALE
-packadd lsp
-packadd snippets
-packadd ultisnips
-packadd lsp-snippets
-packadd lsp-ultisnips
-packadd ale
-packadd lsp-ale
 
 " Call the lsp server on attach callback
 augroup lsp_install

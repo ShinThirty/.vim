@@ -57,3 +57,9 @@ function! _#util#get_var(...) abort
     return exists('a:2') ? a:2 : ''
   endif
 endfunction
+
+" Constructs the necessary inputs for vim-plug for conditionally loaded plugin
+function! _#util#loadWhen(cond, ...)
+  let opts = get(a:000, 0, {})
+  return a:cond ? opts : extend(opts, { 'on': [], 'for': [] })
+endfunction

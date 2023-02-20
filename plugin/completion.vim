@@ -10,13 +10,6 @@ set completeopt=menu,menuone,popup,noselect,noinsert
 " If Vim beeps during completion
 set belloff+=ctrlg
 
-" Load asyncomplete
-packadd asyncomplete
-packadd asyncomplete-lsp
-packadd asyncomplete-look
-packadd asyncomplete-buffer
-packadd asyncomplete-file
-
 " Setup sources
 augroup completion_source
   autocmd!
