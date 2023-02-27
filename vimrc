@@ -167,8 +167,10 @@ Plug 'rhysd/vim-lsp-ale', _#util#loadWhen(!&diff)
 Plug 'prabirshrestha/asyncomplete.vim', _#util#loadWhen(!&diff)
 Plug 'hiterm/asyncomplete-look', _#util#loadWhen(!&diff)
 Plug 'prabirshrestha/asyncomplete-buffer.vim', _#util#loadWhen(!&diff)
+Plug 'prabirshrestha/asyncomplete-emoji.vim', _#util#loadWhen(!&diff)
 Plug 'prabirshrestha/asyncomplete-file.vim', _#util#loadWhen(!&diff)
 Plug 'prabirshrestha/asyncomplete-lsp.vim', _#util#loadWhen(!&diff)
+Plug 'prabirshrestha/asyncomplete-ultisnips.vim', _#util#loadWhen(!&diff)
 
 Plug 'dstein64/vim-startuptime', { 'on': 'StartupTime' }
 

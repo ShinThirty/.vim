@@ -22,11 +22,21 @@ augroup completion_source
         \    'max_buffer_size': 5000000,
         \  },
         \ }))
+  autocmd User asyncomplete_setup call asyncomplete#register_source(asyncomplete#sources#emoji#get_source_options({
+        \ 'name': 'emoji',
+        \ 'allowlist': ['text', 'markdown'],
+        \ 'completor': function('asyncomplete#sources#emoji#completor'),
+        \ }))
   autocmd User asyncomplete_setup call asyncomplete#register_source(asyncomplete#sources#file#get_source_options({
         \ 'name': 'file',
         \ 'allowlist': ['*'],
         \ 'priority': 10,
-        \ 'completor': function('asyncomplete#sources#file#completor')
+        \ 'completor': function('asyncomplete#sources#file#completor'),
+        \ }))
+  autocmd User asyncomplete_setup call asyncomplete#register_source(asyncomplete#sources#ultisnips#get_source_options({
+        \ 'name': 'ultisnips',
+        \ 'allowlist': ['*'],
+        \ 'completor': function('asyncomplete#sources#ultisnips#completor'),
         \ }))
   autocmd User asyncomplete_setup call asyncomplete#register_source({
         \ 'name': 'look',
