@@ -11,8 +11,8 @@ let g:rooter_targets = '*'
 " Project root is indicated by .git repo root
 let g:rooter_patterns = ['.git']
 
-" Change directory for all windows/buffers, rather than a single window
-let g:rooter_cd_cmd = 'cd'
+" Change directory for a single buffer
+let g:rooter_cd_cmd = 'lcd'
 
 " Do not echo when directory is changed
 let g:rooter_silent_chdir = 1
