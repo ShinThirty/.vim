@@ -108,12 +108,3 @@ function! _#search#search_fzf_ripgrep_list_files(query, fullscreen) abort
         \ 'options': ['+m', '--ansi', '--no-sort', '--preview', printf(command_preview, substitute(text_to_search, '\v"(.+)"', '\1', ''))]
         \ }, a:fullscreen))
 endfunction
-
-" File-local search using word under the cursor, or recent selection
-function! _#search#search_from_context(direction, context) abort
-  let text = a:context ==# 'word' ? expand('<cword>') : _#util#get_selected_text(visualmode())
-  let text = substitute(escape(text, a:direction . '\'), '\n', '\\n', 'g')
-  let @/ = '\V' . text
-
-  call feedkeys(a:direction . "\<C-R>=@/\<CR>\<CR>")
-endfunction
