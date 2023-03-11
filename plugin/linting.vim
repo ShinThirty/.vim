@@ -133,6 +133,14 @@ if executable('pylsp')
     autocmd User lsp_setup call lsp#register_server({
           \   'name': 'pylsp',
           \   'cmd': {serverinfo->['pylsp']},
+          \   'workspace_config': {
+          \     'pylsp': {
+          \       'plugins': {
+          \         'flake8': {'maxLineLength': 120},
+          \         'pycodestyle': {'maxLineLength': 120}
+          \       }
+          \     }
+          \   },
           \   'allowlist': ['python'],
           \ })
   augroup END
