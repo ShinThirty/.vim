@@ -145,3 +145,15 @@ if executable('pylsp')
           \ })
   augroup END
 endif
+
+" terraform-ls
+if executable('terraform-ls')
+  augroup lsp_register_terraformls
+    au!
+    autocmd User lsp_setup call lsp#register_server({
+          \   'name': 'terraform-ls',
+          \   'cmd': {serverinfo->['terraform-ls', 'serve']},
+          \   'allowlist': ['terraform'],
+          \ })
+  augroup END
+endif
