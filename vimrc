@@ -96,7 +96,6 @@ Plug 'airblade/vim-rooter'
 Plug 'tpope/vim-obsession'
 
 Plug 'AndrewRadev/splitjoin.vim'
-Plug 'chaoren/vim-wordmotion'
 Plug 'haya14busa/vim-asterisk'
 Plug 'junegunn/vim-easy-align'
 Plug 'ntpeters/vim-better-whitespace'
