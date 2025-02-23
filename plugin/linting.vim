@@ -53,6 +53,27 @@ xmap <silent> <leader><leader>F <Plug>(ale_fix)
 nmap <silent> <leader>K <Plug>(ale_detail)
 nnoremap <silent> <leader><leader>i :ALEInfo<CR>
 
+" basedpyright
+if executable('basedpyright-langserver')
+  augroup lsp_register_basedpyright
+    autocmd!
+    autocmd User lsp_setup call lsp#register_server({
+          \   'name': 'basedpyright',
+          \   'cmd': {server_info->['basedpyright-langserver', '--stdio']},
+          \   'allowlist': ['python'],
+          \   'workspace_config': {
+          \     'basedpyright': {
+          \       'analysis': {
+          \         'autoSearchPaths': v:true,
+          \         'diagnosticMode': 'openFilesOnly',
+          \         'useLibraryCodeForTypes': v:true,
+          \       },
+          \     },
+          \   },
+          \ })
+  augroup END
+endif
+
 " bashls
 if executable('bash-language-server')
   augroup lsp_register_bashls
@@ -186,19 +207,6 @@ if executable('gopls')
   augroup END
 endif
 
-" marksman
-if executable('marksman')
-  augroup lsp_register_marksman
-    au!
-    autocmd User lsp_setup call lsp#register_server({
-          \   'name': 'marksman',
-          \   'cmd': {server_info->['marksman', 'server']},
-          \   'initialization_options': {'diagnostics': 'true'},
-          \   'allowlist': ['markdown'],
-          \ })
-  augroup END
-endif
-
 " hls
 if executable('haskell-language-server-wrapper')
   augroup lsp_register_hls
@@ -217,26 +225,6 @@ if executable('haskell-language-server-wrapper')
   augroup END
 endif
 
-" pylsp
-if executable('pylsp')
-  augroup lsp_register_pylsp
-    au!
-    autocmd User lsp_setup call lsp#register_server({
-          \   'name': 'pylsp',
-          \   'cmd': {serverinfo->['pylsp']},
-          \   'workspace_config': {
-          \     'pylsp': {
-          \       'plugins': {
-          \         'flake8': {'maxLineLength': 120},
-          \         'pycodestyle': {'maxLineLength': 120}
-          \       }
-          \     }
-          \   },
-          \   'allowlist': ['python'],
-          \ })
-  augroup END
-endif
-
 " terraform-ls
 if executable('terraform-ls')
   augroup lsp_register_terraformls
@@ -245,6 +233,19 @@ if executable('terraform-ls')
           \   'name': 'terraform-ls',
           \   'cmd': {serverinfo->['terraform-ls', 'serve']},
           \   'allowlist': ['terraform'],
+          \ })
+  augroup END
+endif
+
+" vscode-json-language-server
+if executable('vscode-json-language-server')
+  augroup lsp_register_vscode-json-language-server
+    au!
+    autocmd User lsp_setup call lsp#register_server({
+          \   'name': 'vscode-json-language-server',
+          \   'cmd': {serverinfo->['vscode-json-language-server', '--stdio']},
+          \   'initialization_options': {'provideFormatter': v:true},
+          \   'allowlist': ['json', 'jsonc'],
           \ })
   augroup END
 endif
