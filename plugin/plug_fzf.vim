@@ -10,7 +10,6 @@ let $FZF_DEFAULT_OPTS = '--layout=reverse --preview-window="noborder:wrap" --inf
 
 " Ctrl-q allows to select multiple elements an open them in quick list
 let g:fzf_action = {
-      \ 'ctrl-q': function('_#qfloc#build_quickfix_list'),
       \ 'ctrl-t': 'tab split',
       \ 'ctrl-s': 'split',
       \ 'ctrl-v': 'vsplit' }

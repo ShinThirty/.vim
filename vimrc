@@ -1,4 +1,9 @@
 vim9script
+# =============================================================================
+# Minimal Vim Configuration - Fallback for when Neovim isn't available
+# Primary Editor: Neovim
+# Use this for: SSH, quick edits, git commits, emergency editing
+# =============================================================================
 
 set autoread                                                 # reload files when changed on disk, i.e. via `git checkout`
 set backupcopy=yes                                           # see :help crontab
@@ -72,108 +77,49 @@ if empty(glob(data_dir .. '/autoload/plug.vim'))
   silent execute '!curl -fLo ' .. data_dir .. '/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
 endif
 
-# Declare plugins
+# =============================================================================
+# Minimal Plugin Set - Essentials Only (28 plugins)
+# =============================================================================
 plug#begin()
 
+# -------------------------------- Theme/UI --------------------------------- #
 Plug 'morhetz/gruvbox'
+Plug 'itchyny/lightline.vim'         # Lighter/faster than vim-airline
+Plug 'ryanoasis/vim-devicons'
 
-Plug 'RRethy/vim-illuminate'
-Plug 'edkolev/tmuxline.vim', { 'on': 'Tmuxline' }
-Plug 'inkarkat/vim-CursorLineCurrentWindow'
-Plug 'justinmk/vim-dirvish'
-Plug 'liuchengxu/vista.vim'
-Plug 'machakann/vim-highlightedyank'
-Plug 'mbbill/undotree'
-Plug 'mhinz/vim-startify'
-Plug 'tpope/vim-eunuch'
-Plug 'vim-airline/vim-airline'
-Plug 'vim-airline/vim-airline-themes'
-
-Plug 'junegunn/goyo.vim'
-Plug 'junegunn/limelight.vim'
-
-Plug 'airblade/vim-rooter'
-Plug 'tpope/vim-obsession'
-
-Plug 'AndrewRadev/splitjoin.vim'
-Plug 'haya14busa/vim-asterisk'
-Plug 'junegunn/vim-easy-align'
-Plug 'ntpeters/vim-better-whitespace'
-Plug 'svermeulen/vim-subversive'
-Plug 'svermeulen/vim-yoink'
-Plug 'tommcdo/vim-exchange'
-Plug 'tpope/vim-abolish'
-Plug 'tpope/vim-capslock'
-Plug 'tpope/vim-characterize'
-Plug 'tpope/vim-commentary'
-Plug 'tpope/vim-endwise'
-Plug 'tpope/vim-repeat'
-Plug 'tpope/vim-speeddating'
-Plug 'tpope/vim-surround'
-Plug 'tpope/vim-unimpaired'
-
-Plug 'chrisbra/csv.vim', { 'for': 'csv' }
-Plug 'fatih/vim-go', { 'for': 'go' }
-Plug 'sheerun/vim-polyglot'
-Plug 'uiiaoo/java-syntax.vim', { 'for': 'java' }
-
-Plug 'kana/vim-textobj-user'
-Plug 'Julian/vim-textobj-variable-segment'
-Plug 'adolenc/vim-textobj-toplevel'
-Plug 'deathlyfrantic/vim-textobj-blanklines'
-Plug 'idbrii/textobj-word-column.vim'
-Plug 'jceb/vim-textobj-uri'
-Plug 'kana/vim-textobj-datetime'
-Plug 'kana/vim-textobj-diff'
-Plug 'kana/vim-textobj-entire'
-Plug 'kana/vim-textobj-indent'
-Plug 'kana/vim-textobj-lastpat'
-Plug 'kana/vim-textobj-line'
-Plug 'preservim/vim-textobj-quote'
-Plug 'preservim/vim-textobj-sentence'
-Plug 'rsrchboy/vim-textobj-heredocs'
-Plug 'saaguero/vim-textobj-pastedtext'
-Plug 'saihoooooooo/vim-textobj-space'
-Plug 'sgur/vim-textobj-parameter'
-Plug 'somini/vim-textobj-fold'
-Plug 'thinca/vim-textobj-between'
-Plug 'whatyouhide/vim-textobj-xmlattr'
-
-Plug 'rhysd/vim-healthcheck'
-
-Plug 'mhinz/vim-signify'
-Plug 'rbong/vim-flog', { 'on': 'Flog' }
-Plug 'samoshkin/vim-mergetool'
-Plug 'tpope/vim-fugitive'
-
+# ------------------------------- Navigation -------------------------------- #
 Plug 'junegunn/fzf'
 Plug 'junegunn/fzf.vim'
 Plug 'pbogut/fzf-mru.vim'
+Plug 'justinmk/vim-dirvish'
 
-Plug 'Raimondi/delimitMate'
-Plug 'andymass/vim-matchup'
-Plug 'rhysd/clever-f.vim'
-Plug 'romainl/vim-qf'
+# ----------------------------- Core Editing -------------------------------- #
+Plug 'tpope/vim-commentary'          # gc to comment
+Plug 'tpope/vim-surround'            # cs, ds, ys for surround
+Plug 'tpope/vim-repeat'              # . repeat for plugins
+Plug 'tpope/vim-unimpaired'          # ]q, [q, etc.
+Plug 'tpope/vim-abolish'             # Smart substitution
+Plug 'tpope/vim-endwise'             # Auto-end structures
+Plug 'jiangmiao/auto-pairs'          # Auto-close brackets (replaces delimitMate)
+Plug 'junegunn/vim-easy-align'       # Alignment
+Plug 'ntpeters/vim-better-whitespace' # Trailing whitespace
 
-Plug 'prabirshrestha/vim-lsp', _#util#loadWhen(!&diff)
-Plug 'honza/vim-snippets', _#util#loadWhen(!&diff)
-Plug 'SirVer/ultisnips', _#util#loadWhen(!&diff)
-Plug 'thomasfaingnaert/vim-lsp-snippets', _#util#loadWhen(!&diff)
-Plug 'thomasfaingnaert/vim-lsp-ultisnips', _#util#loadWhen(!&diff)
-Plug 'dense-analysis/ale', _#util#loadWhen(!&diff)
-Plug 'rhysd/vim-lsp-ale', _#util#loadWhen(!&diff)
+# ----------------------------- Text Objects -------------------------------- #
+Plug 'kana/vim-textobj-user'         # Base for text objects
+Plug 'kana/vim-textobj-entire'       # ae/ie - entire file
+Plug 'kana/vim-textobj-indent'       # ai/ii - indentation
+Plug 'sgur/vim-textobj-parameter'    # a,/i, - function parameters
 
-Plug 'prabirshrestha/asyncomplete.vim', _#util#loadWhen(!&diff)
-Plug 'hiterm/asyncomplete-look', _#util#loadWhen(!&diff)
-Plug 'prabirshrestha/asyncomplete-buffer.vim', _#util#loadWhen(!&diff)
-Plug 'prabirshrestha/asyncomplete-emoji.vim', _#util#loadWhen(!&diff)
-Plug 'prabirshrestha/asyncomplete-file.vim', _#util#loadWhen(!&diff)
-Plug 'prabirshrestha/asyncomplete-lsp.vim', _#util#loadWhen(!&diff)
-Plug 'prabirshrestha/asyncomplete-ultisnips.vim', _#util#loadWhen(!&diff)
+# ---------------------------------- Git ------------------------------------ #
+Plug 'tpope/vim-fugitive'            # Git wrapper
+Plug 'mhinz/vim-signify'             # Git diff in gutter
+Plug 'samoshkin/vim-mergetool'       # Advanced merge conflict resolution
 
-Plug 'dstein64/vim-startuptime', { 'on': 'StartupTime' }
-
-# Always load the vim-devicons as the very last one
-Plug 'ryanoasis/vim-devicons'
+# ------------------------------- Utilities --------------------------------- #
+Plug 'mbbill/undotree'               # Undo tree visualization
+Plug 'mhinz/vim-startify'            # Start screen
+Plug 'tpope/vim-eunuch'              # Unix helpers (:Move, :Rename, etc.)
+Plug 'machakann/vim-highlightedyank' # Highlight yanked text
+Plug 'andymass/vim-matchup'          # Better % matching
 
 plug#end()
