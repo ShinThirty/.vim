@@ -85,7 +85,6 @@ plug#begin()
 # -------------------------------- Theme/UI --------------------------------- #
 Plug 'morhetz/gruvbox'
 Plug 'itchyny/lightline.vim'         # Lighter/faster than vim-airline
-Plug 'ryanoasis/vim-devicons'
 
 # ------------------------------- Navigation -------------------------------- #
 Plug 'junegunn/fzf'
