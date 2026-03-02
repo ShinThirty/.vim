@@ -13,33 +13,32 @@ command! -nargs=* Gdiff tabedit % | Gvdiffsplit <args>
 command! -nargs=* GdiffUpstream tabedit % | exe "Gdiffsplit ".system("git merge-base HEAD $REVIEW_UPSTREAM")
 
 " Git status
-nnoremap <silent> <leader>Gs :Git<CR>
-nnoremap <silent> <leader>GS :FzfGFiles?<CR>
+nnoremap <silent> <leader>gg :Git<CR>
+nnoremap <silent> <leader>gf :FzfGFiles?<CR>
 
 " Git log (reachable from HEAD, --all commits, only commits that affect current file)
-nnoremap <silent> <leader>Glo :FzfCommits<CR>
-nnoremap <silent> <leader>Gla :call <SID>FzfAllCommits()<CR>
-nnoremap <silent> <leader>Glb :FzfBCommits<CR>
+nnoremap <silent> <leader>gl :FzfCommits<CR>
+nnoremap <silent> <leader>gL :call <SID>FzfAllCommits()<CR>
+nnoremap <silent> <leader>gB :FzfBCommits<CR>
 
 " Load file snapshots from previous revisions into a loclist
-nnoremap <silent> <leader>Gh :0Gclog<CR>
-vnoremap <silent> <leader>Gh :Gclog<CR>
+nnoremap <silent> <leader>gh :0Gclog<CR>
+vnoremap <silent> <leader>gh :Gclog<CR>
 
 " Return to working tree version from blob/blame/log
 " Toggle between index and working tree version
-nnoremap <silent> <leader>Ge :Gedit<CR>
+nnoremap <silent> <leader>ge :Gedit<CR>
 
 " Git blame
-nnoremap <silent> <leader>Gb :Git blame<CR>
+nnoremap <silent> <leader>gb :Git blame<CR>
 
 " Diff (vs working tree, vs ancestor commit, vs HEAD)
 " NOTE: use :Gedit | GdiffTab HEAD, to compare index vs HEAD
-nnoremap <silent> <leader>Gdw :Gdiff<CR>
-nnoremap <silent> <leader>Gd~ :Gdiff !~<CR>
-nnoremap <silent> <leader>Gdh :Gdiff HEAD<CR>
+nnoremap <silent> <leader>gd :Gdiff<CR>
+nnoremap <silent> <leader>gD :Gdiff !~<CR>
 
-" Undo changes in working tree
-nnoremap <silent> <leader>Gu :Gread<CR>
+" Undo changes in working tree (revert entire file)
+nnoremap <silent> <leader>gU :Gread<CR>
 
 augroup aug_git_integration
   au!
@@ -68,8 +67,8 @@ endfunction
 
 " PLUGIN: vim-signify
 " Undo and preview diff hunks in normal mode
-nnoremap <silent> <leader>hp :SignifyHunkDiff<cr>
-nnoremap <silent> <leader>hu :SignifyHunkUndo<cr>
+nnoremap <silent> <leader>gp :SignifyHunkDiff<cr>
+nnoremap <silent> <leader>gu :SignifyHunkUndo<cr>
 
 " Text objects for diff hunks
 omap ih <Plug>(signify-motion-inner-pending)
