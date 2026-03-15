@@ -1,17 +1,18 @@
-" Ask before unsafe actions
+vim9script
+# Ask before unsafe actions
 set confirm
 
-" Do not print output of grep, make commands to the terminal.
-" Default is "&2>1 | tee"
+# Do not print output of grep, make commands to the terminal.
+# Default is "&2>1 | tee"
 set shellpipe=&>
 
-" Zsh like <Tab> completion in command mode set wildmenu
-set wildmenu                                                 " show a navigable menu for tab completion
+# Zsh like <Tab> completion in command mode
+set wildmenu                                                 # show a navigable menu for tab completion
 set wildmode=longest,list,full
 
-" Files will be ignored when expanding globs.
+# Files will be ignored when expanding globs.
 set wildignore+=.hg,.git,.svn,*.swp,*.bak,*.pyc,*.class,log/**,node_modules/**,target/**,tmp/**,*.rbc
 
-" Expand '%%' and '##' for current/alternate files in command line
+# Expand '%%' and '##' for current/alternate files in command line
 cnoremap %% <C-R>=fnameescape(expand('%'))<cr>
 cnoremap ## <C-R>=fnameescape(expand('#'))<cr>

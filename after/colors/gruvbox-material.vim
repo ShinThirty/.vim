@@ -19,7 +19,7 @@ hi! Folded ctermbg=NONE guibg=NONE
 
 if has('terminal') && has('termguicolors') && &t_Co >= '256'
   # Override terminal colorscheme by providing mapping for 16 basic ANSI colors
-  # Theme: gruvbox
+  # Theme: gruvbox-material
   g:terminal_ansi_colors = [
     '#1d2021',
     '#cc241d',

@@ -25,7 +25,7 @@ nnoremap <leader><leader>v :source $MYVIMRC<CR>:exe ":echo 'Configuration is rel
 
 # embedded terminal configurations
 tnoremap <Esc> <C-\><C-N>
-tnoremap <expr> <C-R> '<C-\><C-N>"'.nr2char(getchar()).'pi'
+tnoremap <expr> <C-R> '<C-\><C-N>"' .. nr2char(getchar()) .. 'pi'
 
 augroup ftdetect_general
   autocmd!
@@ -78,42 +78,38 @@ if empty(glob(data_dir .. '/autoload/plug.vim'))
 endif
 
 # =============================================================================
-# Minimal Plugin Set - Essentials Only (28 plugins)
+# Minimal Plugin Set - Essentials Only (24 plugins)
 # =============================================================================
 plug#begin()
 
 # -------------------------------- Theme/UI --------------------------------- #
-Plug 'morhetz/gruvbox'
+Plug 'sainnhe/gruvbox-material'
 Plug 'itchyny/lightline.vim'         # Lighter/faster than vim-airline
 Plug 'mengelbrecht/lightline-bufferline'
 
 # ------------------------------- Navigation -------------------------------- #
 Plug 'junegunn/fzf'
 Plug 'junegunn/fzf.vim'
-Plug 'pbogut/fzf-mru.vim'
 Plug 'justinmk/vim-dirvish'
 
 # ----------------------------- Core Editing -------------------------------- #
-Plug 'tpope/vim-commentary'          # gc to comment
+Plug 'tpope/vim-commentary'          # gc/gcc for commenting
 Plug 'tpope/vim-surround'            # cs, ds, ys for surround
 Plug 'tpope/vim-repeat'              # . repeat for plugins
 Plug 'tpope/vim-unimpaired'          # ]q, [q, etc.
 Plug 'tpope/vim-abolish'             # Smart substitution
 Plug 'tpope/vim-endwise'             # Auto-end structures
-Plug 'jiangmiao/auto-pairs'          # Auto-close brackets (replaces delimitMate)
+Plug 'cohama/lexima.vim'              # Auto-close brackets (maintained alternative to auto-pairs)
 Plug 'junegunn/vim-easy-align'       # Alignment
 Plug 'ntpeters/vim-better-whitespace' # Trailing whitespace
 
 # ----------------------------- Text Objects -------------------------------- #
-Plug 'kana/vim-textobj-user'         # Base for text objects
-Plug 'kana/vim-textobj-entire'       # ae/ie - entire file
-Plug 'kana/vim-textobj-indent'       # ai/ii - indentation
-Plug 'sgur/vim-textobj-parameter'    # a,/i, - function parameters
+Plug 'wellle/targets.vim'            # Many text objects (arguments, separators, pairs, quotes)
+Plug 'michaeljsmith/vim-indent-object' # ai/ii - indentation (standalone)
 
 # ---------------------------------- Git ------------------------------------ #
 Plug 'tpope/vim-fugitive'            # Git wrapper
 Plug 'mhinz/vim-signify'             # Git diff in gutter
-Plug 'samoshkin/vim-mergetool'       # Advanced merge conflict resolution
 
 # ------------------------------- Utilities --------------------------------- #
 Plug 'mbbill/undotree'               # Undo tree visualization

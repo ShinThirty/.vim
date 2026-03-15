@@ -1,76 +1,81 @@
+vim9script
+
 if exists('g:__loaded_git')
   finish
 endif
-let g:__loaded_git = 1
+g:__loaded_git = 1
 
-" Customize the options used by 'git log':
-let g:fzf_commits_log_options = '--graph --color=always --format="%C(yellow)%h%C(reset) %C(cyan)%d%C(reset) %s %C(240)%cr%C(reset)"'
-let g:__fzf_commits_log_options = g:fzf_commits_log_options
+import '../lib/fugitive.vim'
 
-" Open diffs in a new tab
-" NOTE: this overwrites old deprecated :Gdiff command from vim-fugitive
+# Customize the options used by 'git log':
+g:fzf_commits_log_options = '--graph --color=always --format="%C(yellow)%h%C(reset) %C(cyan)%d%C(reset) %s %C(240)%cr%C(reset)"'
+g:__fzf_commits_log_options = g:fzf_commits_log_options
+
+# Open diffs in a new tab
+# NOTE: this overwrites old deprecated :Gdiff command from vim-fugitive
 command! -nargs=* Gdiff tabedit % | Gvdiffsplit <args>
-command! -nargs=* GdiffUpstream tabedit % | exe "Gdiffsplit ".system("git merge-base HEAD $REVIEW_UPSTREAM")
+command! -nargs=* GdiffUpstream tabedit % | exe "Gdiffsplit " .. system("git merge-base HEAD $REVIEW_UPSTREAM")
 
-" Git status
+# Git status
 nnoremap <silent> <leader>gg :Git<CR>
 nnoremap <silent> <leader>gf :FzfGFiles?<CR>
 
-" Git log (reachable from HEAD, --all commits, only commits that affect current file)
+# Git log (reachable from HEAD, --all commits, only commits that affect current file)
 nnoremap <silent> <leader>gl :FzfCommits<CR>
-nnoremap <silent> <leader>gL :call <SID>FzfAllCommits()<CR>
+nnoremap <silent> <leader>gL <ScriptCmd>FzfAllCommits()<CR>
 nnoremap <silent> <leader>gB :FzfBCommits<CR>
 
-" Load file snapshots from previous revisions into a loclist
+# Load file snapshots from previous revisions into a loclist
 nnoremap <silent> <leader>gh :0Gclog<CR>
 vnoremap <silent> <leader>gh :Gclog<CR>
 
-" Return to working tree version from blob/blame/log
-" Toggle between index and working tree version
+# Return to working tree version from blob/blame/log
+# Toggle between index and working tree version
 nnoremap <silent> <leader>ge :Gedit<CR>
 
-" Git blame
+# Git blame
 nnoremap <silent> <leader>gb :Git blame<CR>
 
-" Diff (vs working tree, vs ancestor commit, vs HEAD)
-" NOTE: use :Gedit | GdiffTab HEAD, to compare index vs HEAD
+# Diff (vs working tree, vs ancestor commit, vs HEAD)
+# NOTE: use :Gedit | GdiffTab HEAD, to compare index vs HEAD
 nnoremap <silent> <leader>gd :Gdiff<CR>
 nnoremap <silent> <leader>gD :Gdiff !~<CR>
 
-" Undo changes in working tree (revert entire file)
+# Undo changes in working tree (revert entire file)
 nnoremap <silent> <leader>gU :Gread<CR>
 
 augroup aug_git_integration
   au!
 
-  " Show Fugitive status window in separate tab
-  autocmd BufEnter */.git/index
-        \ if !exists('b:created') && get(b:, 'fugitive_type', '') == 'index' |
-        \   let b:created = 1 |
-        \   wincmd T |
-        \ endif
+  # Show Fugitive status window in separate tab
+  autocmd BufEnter */.git/index {
+      if !exists('b:created') && get(b:, 'fugitive_type', '') == 'index'
+        b:created = 1
+        wincmd T
+      endif
+    }
 
-  " Collapse status window when viewing diff or editing commit message
-  autocmd BufLeave */.git/index call _#fugitive#OnStatusBufferEnterOrLeave(0)
-  autocmd BufEnter */.git/index call _#fugitive#OnStatusBufferEnterOrLeave(1)
+  # Collapse status window when viewing diff or editing commit message
+  autocmd BufLeave */.git/index fugitive.OnStatusBufferEnterOrLeave(false)
+  autocmd BufEnter */.git/index fugitive.OnStatusBufferEnterOrLeave(true)
 
-  " Delete fugitive buffers automatically on leave
+  # Delete fugitive buffers automatically on leave
   autocmd BufReadPost fugitive://* set bufhidden=wipe
 augroup END
 
-" Show all commits (e.g git log --all) by changing log options for the duration of the command
-function! s:FzfAllCommits()
-  let g:fzf_commits_log_options .= ' --all'
+# Show all commits (e.g git log --all) by changing log options for the duration of the command
+def FzfAllCommits()
+  g:fzf_commits_log_options ..= ' --all'
   FzfCommits
-  let g:fzf_commits_log_options = g:__fzf_commits_log_options
-endfunction
+  g:fzf_commits_log_options = g:__fzf_commits_log_options
+enddef
 
-" PLUGIN: vim-signify
-" Undo and preview diff hunks in normal mode
+# PLUGIN: vim-signify
+# Undo and preview diff hunks in normal mode
 nnoremap <silent> <leader>gp :SignifyHunkDiff<cr>
 nnoremap <silent> <leader>gu :SignifyHunkUndo<cr>
 
-" Text objects for diff hunks
+# Text objects for diff hunks
 omap ih <Plug>(signify-motion-inner-pending)
 xmap ih <Plug>(signify-motion-inner-visual)
 omap ah <Plug>(signify-motion-outer-pending)
