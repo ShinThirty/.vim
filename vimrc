@@ -64,7 +64,6 @@ const disabled_built_ins = [
   '2html_plugin',
   'logipat',
   'rrhelper',
-  'matchit',
 ]
 
 for plugin in disabled_built_ins
@@ -78,7 +77,7 @@ if empty(glob(data_dir .. '/autoload/plug.vim'))
 endif
 
 # =============================================================================
-# Minimal Plugin Set - Essentials Only (24 plugins)
+# Minimal Plugin Set - Essentials Only (21 plugins)
 # =============================================================================
 plug#begin()
 
@@ -93,7 +92,6 @@ Plug 'junegunn/fzf.vim'
 Plug 'justinmk/vim-dirvish'
 
 # ----------------------------- Core Editing -------------------------------- #
-Plug 'tpope/vim-commentary'          # gc/gcc for commenting
 Plug 'tpope/vim-surround'            # cs, ds, ys for surround
 Plug 'tpope/vim-repeat'              # . repeat for plugins
 Plug 'tpope/vim-unimpaired'          # ]q, [q, etc.
@@ -105,7 +103,6 @@ Plug 'ntpeters/vim-better-whitespace' # Trailing whitespace
 
 # ----------------------------- Text Objects -------------------------------- #
 Plug 'wellle/targets.vim'            # Many text objects (arguments, separators, pairs, quotes)
-Plug 'michaeljsmith/vim-indent-object' # ai/ii - indentation (standalone)
 
 # ---------------------------------- Git ------------------------------------ #
 Plug 'tpope/vim-fugitive'            # Git wrapper
@@ -116,6 +113,8 @@ Plug 'mbbill/undotree'               # Undo tree visualization
 Plug 'mhinz/vim-startify'            # Start screen
 Plug 'tpope/vim-eunuch'              # Unix helpers (:Move, :Rename, etc.)
 Plug 'machakann/vim-highlightedyank' # Highlight yanked text
-Plug 'andymass/vim-matchup'          # Better % matching
 
 plug#end()
+
+# Enable built-in comment plugin (gc/gcc)
+packadd comment

@@ -9,7 +9,7 @@ Minimal vim configuration used as a fallback when neovim isn't available (SSH, q
 - `vimrc` - Entry point (vim9script). Options, autocmds, plugin declarations (vim-plug)
 - `plugin/` - Keymaps organized by category
   - `colors.vim`, `diff.vim`, `folding.vim`, `formatting.vim`, `git.vim`, `search.vim`, `ui.vim`, `visual.vim`, `window.vim`, `yank.vim`, `insert.vim`, `line-manipulation.vim`, `command.vim`
-  - `plug_*.vim` - Plugin-specific configs (dirvish, easyalign, fzf, lightline, matchup, undotree, whitespace)
+  - `plug_*.vim` - Plugin-specific configs (dirvish, easyalign, fzf, lightline, undotree, whitespace)
 - `after/colors/gruvbox-material.vim` - Gruvbox-material theme overrides (loaded by ColorScheme autocmd)
 - `lib/` - Helper functions via vim9script `export def` / `import` (diff, fugitive, search, util, window)
 - `plugged/` - vim-plug install directory (not committed)
@@ -19,7 +19,8 @@ Minimal vim configuration used as a fallback when neovim isn't available (SSH, q
 - **Vim9script**: All files use vim9script syntax, `lib/` uses `export def` / `import`
 - **Theme**: gruvbox-material dark hard (original palette)
 - **Plugin manager**: vim-plug, plugins declared in `vimrc`
-- **Minimal plugin set**: ~24 plugins, essentials only
+- **Minimal plugin set**: ~21 plugins, essentials only
+- **Built-in comment plugin**: enabled via `packadd comment` (gc/gcc)
 - **Keymaps**: Organized by category in `plugin/*.vim`, plugin-specific in `plugin/plug_*.vim`
 - **Leader**: Space
 
