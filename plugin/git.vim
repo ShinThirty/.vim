@@ -16,33 +16,32 @@ g:__fzf_commits_log_options = g:fzf_commits_log_options
 command! -nargs=* Gdiff tabedit % | Gvdiffsplit <args>
 command! -nargs=* GdiffUpstream tabedit % | exe "Gdiffsplit " .. system("git merge-base HEAD $REVIEW_UPSTREAM")
 
-# Git status
-nnoremap <silent> <leader>gg :Git<CR>
-nnoremap <silent> <leader>gf :FzfGFiles?<CR>
+# Git (fugitive + fzf) — <leader>G prefix
+nnoremap <silent> <leader>Gs :Git<CR>
+nnoremap <silent> <leader>GS :FzfGFiles?<CR>
 
-# Git log (reachable from HEAD, --all commits, only commits that affect current file)
-nnoremap <silent> <leader>gl :FzfCommits<CR>
-nnoremap <silent> <leader>gL <ScriptCmd>FzfAllCommits()<CR>
-nnoremap <silent> <leader>gB :FzfBCommits<CR>
+# Git log
+nnoremap <silent> <leader>Glo :FzfCommits<CR>
+nnoremap <silent> <leader>GlL <ScriptCmd>FzfAllCommits()<CR>
+nnoremap <silent> <leader>Glb :FzfBCommits<CR>
 
 # Load file snapshots from previous revisions into a loclist
-nnoremap <silent> <leader>gh :0Gclog<CR>
-vnoremap <silent> <leader>gh :Gclog<CR>
+nnoremap <silent> <leader>Gh :0Gclog<CR>
+vnoremap <silent> <leader>Gh :Gclog<CR>
 
 # Return to working tree version from blob/blame/log
-# Toggle between index and working tree version
-nnoremap <silent> <leader>ge :Gedit<CR>
+nnoremap <silent> <leader>Ge :Gedit<CR>
 
 # Git blame
-nnoremap <silent> <leader>gb :Git blame<CR>
+nnoremap <silent> <leader>Gb :Git blame<CR>
 
-# Diff (vs working tree, vs ancestor commit, vs HEAD)
+# Diff (vs working tree, vs ancestor commit)
 # NOTE: use :Gedit | GdiffTab HEAD, to compare index vs HEAD
-nnoremap <silent> <leader>gd :Gdiff<CR>
-nnoremap <silent> <leader>gD :Gdiff !~<CR>
+nnoremap <silent> <leader>Gdw :Gdiff<CR>
+nnoremap <silent> <leader>Gd~ :Gdiff !~<CR>
 
 # Undo changes in working tree (revert entire file)
-nnoremap <silent> <leader>gU :Gread<CR>
+nnoremap <silent> <leader>Gu :Gread<CR>
 
 augroup aug_git_integration
   au!

@@ -40,7 +40,7 @@ imap <c-x><c-l> <plug>(fzf-complete-buffer-line)
 
 # Mappings
 nnoremap <silent> <leader>ff :FzfFiles<CR>
-nnoremap <silent> <leader>fp :FzfHistory<CR>
+nnoremap <silent> <leader>fr :FzfHistory<CR>
 nnoremap <silent> <leader>fb  :FzfBuffers<CR>
 nnoremap <silent> <leader>fgl :FzfBLines<CR>
 nnoremap <silent> <leader>f`  :FzfMarks<CR>

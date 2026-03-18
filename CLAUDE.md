@@ -13,6 +13,7 @@ Minimal vim configuration used as a fallback when neovim isn't available (SSH, q
 - `after/colors/gruvbox-material.vim` - Gruvbox-material theme overrides (loaded by ColorScheme autocmd)
 - `lib/` - Helper functions via vim9script `export def` / `import` (diff, fugitive, search, util, window)
 - `plugged/` - vim-plug install directory (not committed)
+- `cheatsheet.md` - Key bindings reference
 
 ## Key conventions
 
@@ -22,6 +23,7 @@ Minimal vim configuration used as a fallback when neovim isn't available (SSH, q
 - **Minimal plugin set**: ~21 plugins, essentials only
 - **Built-in comment plugin**: enabled via `packadd comment` (gc/gcc)
 - **Keymaps**: Organized by category in `plugin/*.vim`, plugin-specific in `plugin/plug_*.vim`
+- **Keymap groups**: `<leader>f` (find), `<leader>g` (git hunk/signify), `<leader>G` (git fugitive/fzf), `<leader>t` (toggle), `<leader>/` (search)
 - **Leader**: Space
 
 ## Submodule notes
