@@ -78,7 +78,7 @@ enddef
 export def SearchFzfRipgrep(query: string, fullscreen: number)
   var command_fmt = 'rg --column --line-number --no-heading --color=always --smart-case %s || true'
   var command = printf(command_fmt, query)
-  call fzf#vim#grep(command, 1, fzf#vim#with_preview(), fullscreen)
+  fzf#vim#grep(command, 1, fzf#vim#with_preview(), fullscreen)
 enddef
 
 # Ripgrep search, with instant query as you type. Fzf is used as a dummy
@@ -94,7 +94,7 @@ export def SearchFzfRipgrepInstant(query: string, fullscreen: number)
     ? substitute(initial_command, '\V' .. text_to_search, '{q}', '')
     : printf(command_fmt, '{q}')
   var spec = {'options': ['--phony', '--query', substitute(text_to_search, '\v"(.+)"', '\1', ''), '--bind', 'change:reload:' .. reload_command]}
-  call fzf#vim#grep(initial_command, 1, fzf#vim#with_preview(spec), fullscreen)
+  fzf#vim#grep(initial_command, 1, fzf#vim#with_preview(spec), fullscreen)
 enddef
 
 # Ripgrep search, but show only list of files (-l)
@@ -105,7 +105,7 @@ export def SearchFzfRipgrepListFiles(query: string, fullscreen: number)
 
   var command_search = 'rg --files-with-matches --no-messages --color=always --smart-case %s  || true'
   var command_preview = 'bat --style=numbers --color=always {} 2> /dev/null | rg --color always --colors "match:bg:yellow" --context 10 "%s"'
-  call fzf#run(fzf#wrap({
+  fzf#run(fzf#wrap({
     'source': printf(command_search, query),
     'options': ['+m', '--ansi', '--no-sort', '--preview', printf(command_preview, substitute(text_to_search, '\v"(.+)"', '\1', ''))]
   }, fullscreen))

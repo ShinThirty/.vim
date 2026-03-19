@@ -14,7 +14,7 @@ g:__fzf_commits_log_options = g:fzf_commits_log_options
 # Open diffs in a new tab
 # NOTE: this overwrites old deprecated :Gdiff command from vim-fugitive
 command! -nargs=* Gdiff tabedit % | Gvdiffsplit <args>
-command! -nargs=* GdiffUpstream tabedit % | exe "Gdiffsplit " .. system("git merge-base HEAD $REVIEW_UPSTREAM")
+command! -nargs=* GdiffUpstream tabedit % | exe "Gdiffsplit " .. trim(system("git merge-base HEAD $REVIEW_UPSTREAM"))
 
 # Git (fugitive + fzf) — <leader>G prefix
 nnoremap <silent> <leader>Gs :Git<CR>
@@ -65,8 +65,8 @@ augroup END
 # Show all commits (e.g git log --all) by changing log options for the duration of the command
 def FzfAllCommits()
   g:fzf_commits_log_options ..= ' --all'
-  FzfCommits
-  g:fzf_commits_log_options = g:__fzf_commits_log_options
+  execute 'FzfCommits'
+  autocmd BufWinLeave * ++once g:fzf_commits_log_options = g:__fzf_commits_log_options
 enddef
 
 # PLUGIN: vim-signify

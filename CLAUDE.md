@@ -8,7 +8,7 @@ Minimal vim configuration used as a fallback when neovim isn't available (SSH, q
 
 - `vimrc` - Entry point (vim9script). Options, autocmds, plugin declarations (vim-plug)
 - `plugin/` - Keymaps organized by category
-  - `colors.vim`, `diff.vim`, `folding.vim`, `formatting.vim`, `git.vim`, `search.vim`, `ui.vim`, `visual.vim`, `window.vim`, `yank.vim`, `insert.vim`, `line-manipulation.vim`, `command.vim`
+  - `colors.vim`, `diff.vim`, `folding.vim`, `formatting.vim`, `git.vim`, `search.vim`, `terminal.vim`, `ui.vim`, `visual.vim`, `window.vim`, `yank.vim`, `insert.vim`, `line-manipulation.vim`, `command.vim`
   - `plug_*.vim` - Plugin-specific configs (dirvish, easyalign, fzf, lightline, undotree, whitespace)
 - `after/colors/gruvbox-material.vim` - Gruvbox-material theme overrides (loaded by ColorScheme autocmd)
 - `lib/` - Helper functions via vim9script `export def` / `import` (diff, fugitive, search, util, window)

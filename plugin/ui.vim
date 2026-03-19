@@ -7,8 +7,11 @@ g:__loaded_ui = 1
 
 set encoding=utf-8
 
-# Show absolute line numbers in a gutter
+# Show line numbers in a gutter
 set number
+set relativenumber
+
+nnoremap <silent> <leader>tn :set relativenumber!<CR>
 
 # Do not warn abount unsaved changes when navigating to another buffer
 set hidden

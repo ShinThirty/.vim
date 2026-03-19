@@ -58,7 +58,7 @@ Leader: `<Space>`
 | Key         | Action              |
 |-------------|---------------------|
 | \<leader\>th | Search highlighting|
-| \<leader\>tp | Paste mode         |
+| \<leader\>tn | Relative line numbers |
 | \<leader\>tw | Line wrap          |
 | \<leader\>tz | Folding            |
 
@@ -104,8 +104,7 @@ Leader: `<Space>`
 
 | Key         | Action              |
 |-------------|---------------------|
-| C-v v       | Paste verbatim      |
-| C-v p / P   | Paste with formatting |
+| C-v p / P   | Paste from clipboard |
 | C-v c       | Insert char by code |
 | C-v d       | Insert digraph      |
 | C-r         | Paste (undoable)    |
@@ -126,5 +125,6 @@ Leader: `<Space>`
 
 | Key         | Action              |
 |-------------|---------------------|
+| \<leader\>x | Toggle terminal     |
 | \<leader\>[ | Toggle undotree     |
 | \<leader\>\<leader\>v | Reload vimrc |

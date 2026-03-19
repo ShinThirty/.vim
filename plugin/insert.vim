@@ -5,11 +5,6 @@ if exists('g:__loaded_insert')
 endif
 g:__loaded_insert = 1
 
-# When pasting from clipboard, Vim acts as though each character has been typed by hand.
-# "set paste" option turns off Insert mode mappings and autoindentation, so text is pasted verbatim, and is not reindented. No formatting is done
-nnoremap <silent> <leader>tp :set paste!<CR>
-set pastetoggle=<F11>
-
 # Allow Backspace to work over indent, line endings, and start of insert. By default Backspace works only against inserted text
 set backspace=indent,eol,start
 
@@ -35,11 +30,7 @@ nnoremap <BS> i<BS>
 # Which can be undone with '<C-o>u'
 inoremap <C-r> <C-g>u<C-r>
 
-# <C-v>v, paste verbatim, by entering Paste mode
-# Treat paste as a separate undoable operation
-imap <C-v>v <C-g>u<F11><C-r>*<F11>
-
-# <C-v>p, paste with formatting, due to 'g:yoinkAutoFormatPaste=1'
+# <C-v>p/P, paste from system clipboard in insert mode
 inoremap <C-v>p <ESC>pi
 inoremap <C-v>P <ESC>Pi
 
