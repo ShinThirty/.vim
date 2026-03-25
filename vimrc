@@ -8,6 +8,14 @@ vim9script
 set autoread                                                 # reload files when changed on disk, i.e. via `git checkout`
 set backupcopy=yes                                           # see :help crontab
 set directory-=.                                             # don't store swapfiles in the current directory
+
+# Persistent undo (separate from nvim to avoid incompatible undo files)
+const undo_dir = $HOME .. '/.cache/vim/undo'
+if !isdirectory(undo_dir)
+  mkdir(undo_dir, 'p')
+endif
+&undodir = undo_dir
+set undofile
 set laststatus=2                                             # always show statusline
 set ruler                                                    # show where you are
 set showcmd
