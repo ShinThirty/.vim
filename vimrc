@@ -85,7 +85,7 @@ if empty(glob(data_dir .. '/autoload/plug.vim'))
 endif
 
 # =============================================================================
-# Minimal Plugin Set - Essentials Only (21 plugins)
+# Minimal Plugin Set - Essentials Only
 # =============================================================================
 plug#begin()
 
@@ -100,6 +100,7 @@ Plug 'junegunn/fzf.vim'
 Plug 'justinmk/vim-dirvish'
 
 # ----------------------------- Core Editing -------------------------------- #
+Plug 'tpope/vim-sleuth'              # Auto-detect indentation
 Plug 'tpope/vim-surround'            # cs, ds, ys for surround
 Plug 'tpope/vim-repeat'              # . repeat for plugins
 Plug 'tpope/vim-unimpaired'          # ]q, [q, etc.
