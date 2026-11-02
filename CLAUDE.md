@@ -21,7 +21,7 @@ Minimal vim configuration used as a fallback when neovim isn't available (SSH, q
 - **Theme**: gruvbox-material dark hard (original palette)
 - **Plugin manager**: vim-plug, plugins declared in `vimrc`
 - **Minimal plugin set**: essentials only
-- **Built-in comment plugin**: enabled via `packadd comment` (gc/gcc)
+- **Built-in packages**: `comment` (gc/gcc) and `hlyank` (yank highlight), enabled via `packadd`
 - **Keymaps**: Organized by category in `plugin/*.vim`, plugin-specific in `plugin/plug_*.vim`
 - **Keymap groups**: `<leader>f` (find), `<leader>g` (git hunk/signify), `<leader>G` (git fugitive/fzf), `<leader>t` (toggle), `<leader>/` (search)
 - **Leader**: Space

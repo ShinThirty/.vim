@@ -121,9 +121,10 @@ Plug 'mhinz/vim-signify'             # Git diff in gutter
 Plug 'mbbill/undotree'               # Undo tree visualization
 Plug 'mhinz/vim-startify'            # Start screen
 Plug 'tpope/vim-eunuch'              # Unix helpers (:Move, :Rename, etc.)
-Plug 'machakann/vim-highlightedyank' # Highlight yanked text
 
 plug#end()
 
 # Enable built-in comment plugin (gc/gcc)
 packadd comment
+# Enable built-in yank highlight (Vim 9.1.1228+)
+packadd hlyank

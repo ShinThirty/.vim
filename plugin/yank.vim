@@ -5,8 +5,8 @@ if exists('g:__loaded_yank')
 endif
 g:__loaded_yank = 1
 
-# makes highlighted yank persistent
-g:highlightedyank_highlight_duration = 1000
+# Yank highlight duration in ms, for the built-in hlyank (packadd in vimrc)
+g:hlyank_duration = 1000
 
 # Clipboard
 if has('clipboard')
