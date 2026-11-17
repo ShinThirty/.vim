@@ -72,9 +72,6 @@ set noerrorbells
 set visualbell t_vb=
 
 # Performance optimizations
-# Indicate we have a fast terminal connection. Improves smooth redrawing
-set ttyfast
-
 # After given time, Vim will stop hihglighting further matches
 # Syntax highlighting vs performance trade-off
 set redrawtime=600

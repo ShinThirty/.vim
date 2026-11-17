@@ -7,7 +7,6 @@ set confirm
 set shellpipe=&>
 
 # Zsh like <Tab> completion in command mode
-set wildmenu                                                 # show a navigable menu for tab completion
 set wildmode=longest,list,full
 
 # Files will be ignored when expanding globs.

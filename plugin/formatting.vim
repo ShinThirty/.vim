@@ -29,5 +29,12 @@ set wrap
 # Toggle wrap
 nnoremap <leader>tw :<C-u>setl wrap!<CR>
 
+# Strip trailing whitespace (listchars marks it) in the range, or the whole buffer
+command! -range=% StripWhitespace {
+  const view = winsaveview()
+  keeppatterns :<line1>,<line2>s/\s\+$//e
+  winrestview(view)
+}
+
 # no octal numbering for <C-A> and <C-X>
 set nrformats-=octal

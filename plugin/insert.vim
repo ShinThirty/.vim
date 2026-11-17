@@ -5,9 +5,6 @@ if exists('g:__loaded_insert')
 endif
 g:__loaded_insert = 1
 
-# Allow Backspace to work over indent, line endings, and start of insert. By default Backspace works only against inserted text
-set backspace=indent,eol,start
-
 # Tweak autocompletion behavior for <C-n>/<C-p> in insert mode
 # Default is ".,w,b,u,t,i" without "i", where:
 # . - scan current buffer. Same to invoking <C-x><C-n> individually

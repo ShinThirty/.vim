@@ -22,8 +22,8 @@ set showcmd
 
 # Enable basic mouse behavior such as resizing buffers.
 set mouse=a
-if exists('$TMUX')  # Support resizing in tmux
-  set ttymouse=xterm2
+if exists('$TMUX')  # Support resizing in tmux, past column 223 too
+  set ttymouse=sgr
 endif
 
 # keyboard shortcuts
@@ -78,12 +78,6 @@ for plugin in disabled_built_ins
   g:['loaded_' .. plugin] = 1
 endfor
 
-# Bootstrap vim-plug
-const data_dir = '~/.vim'
-if empty(glob(data_dir .. '/autoload/plug.vim'))
-  silent execute '!curl -fLo ' .. data_dir .. '/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
-endif
-
 # =============================================================================
 # Minimal Plugin Set - Essentials Only
 # =============================================================================
@@ -108,7 +102,6 @@ Plug 'tpope/vim-abolish'             # Smart substitution
 Plug 'tpope/vim-endwise'             # Auto-end structures
 Plug 'cohama/lexima.vim'              # Auto-close brackets (maintained alternative to auto-pairs)
 Plug 'junegunn/vim-easy-align'       # Alignment
-Plug 'ntpeters/vim-better-whitespace' # Trailing whitespace
 
 # ----------------------------- Text Objects -------------------------------- #
 Plug 'wellle/targets.vim'            # Many text objects (arguments, separators, pairs, quotes)
@@ -119,7 +112,6 @@ Plug 'mhinz/vim-signify'             # Git diff in gutter
 
 # ------------------------------- Utilities --------------------------------- #
 Plug 'mbbill/undotree'               # Undo tree visualization
-Plug 'mhinz/vim-startify'            # Start screen
 Plug 'tpope/vim-eunuch'              # Unix helpers (:Move, :Rename, etc.)
 
 plug#end()

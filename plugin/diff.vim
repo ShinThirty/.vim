@@ -7,13 +7,9 @@ g:__loaded_diff = 1
 
 import '../lib/diff.vim'
 
-# Open diffs in vertical splits
-# Use 'xdiff' library options: patience algorithm with indent-heuristics (same to Git options)
-# NOTE: vim uses the external diff utility which doesn't do word diffs nor can it find moved-and-modified lines.
-# NOTE: still this algorithm is worse than "delta" or "DiffMerge"
-# See: https://stackoverflow.com/questions/36519864/the-way-to-improve-vimdiff-similarity-searching-mechanism
-# See: https://vimways.org/2018/the-power-of-diff/
-set diffopt=internal,filler,vertical,context:5,foldcolumn:1,indent-heuristic,algorithm:patience
+# Added to the defaults (internal, filler, closeoff, indent-heuristic, inline:char):
+# vertical splits, 5 lines of context, and git's patience algorithm
+set diffopt+=vertical,context:5,foldcolumn:1,algorithm:patience
 
 # Detect if vim is started as a 'git difftool' (e.g. vim -d, vimdiff)
 if &diff
